@@ -1,7 +1,7 @@
 {
- "ban": "1.0.0",
+ "ban": "1.0.1",
  "chuongtrinh": "https://raw.githubusercontent.com/devqanh/firmware-sathach/main/firmware-da-ky.bin",
- "banDuLieu": 2,
+ "banDuLieu": 3,
  "tepLe": [
   {
    "duongdan": "/a/1/am_thanh_khancap.pcm",
@@ -836,7 +836,7 @@
   {
    "duongdan": "/ban-du-lieu.txt",
    "url": "https://raw.githubusercontent.com/devqanh/firmware-sathach/main/du-lieu/ban-du-lieu.txt",
-   "bam": "53c234e5e8472b6ac51c1ae1cab3fe06fad053beb8ebfd8977b010655bfdd3c3"
+   "bam": "1121cfccd5913f0a63fec40a6ffd44ea64f9dc135c66634ba001d10bcf4302a2"
   }
  ]
 }

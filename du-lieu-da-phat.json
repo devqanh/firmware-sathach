@@ -1,5 +1,5 @@
 {
- "banDuLieu": 2,
+ "banDuLieu": 3,
  "tep": {
   "/a/1/am_thanh_khancap.pcm": "d414fb03eda2026ba2a79c169d01284280c08dd292082abdc4e6484aca9451e0",
   "/a/1/ban_bi_truat_quyen_thi.pcm": "aa746f7c7be963405ac96a48d96877a0aa8726e0307219849e715fa88d5751d2",
@@ -166,7 +166,6 @@
   "/a/hd/khong_tinh_loi.pcm": "ceeaf1abc64c03ae9bbf26ad80be2d01d4d01ab1c9d81d61ad29ad947458f827",
   "/a/hd/ve_cham_loi.pcm": "5f519eba75f364006d1819ef3f29f103c3dca31c00f9f53a232225c20a11bec9",
   "/a/x/di_sai_duong.pcm": "2e61598f43efbe6ac1175b5027eb8b6bd986a744a6aa8dbc0917314e6bf8dad7",
-  "/profiles.json": "a20dd341443e61f8b287f770149ddebcaa2fff8f229fc3acfd24fa8c588df70d",
-  "/ban-du-lieu.txt": "53c234e5e8472b6ac51c1ae1cab3fe06fad053beb8ebfd8977b010655bfdd3c3"
+  "/profiles.json": "a20dd341443e61f8b287f770149ddebcaa2fff8f229fc3acfd24fa8c588df70d"
  }
 }
