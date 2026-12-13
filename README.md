@@ -16,13 +16,17 @@ nạp được firmware lạ vào máy.
 
 ## Cách cập nhật một máy
 
-1. Giữ hai nút VOL ở hông máy 2 giây (khi chưa vào bài thi) — màn hình bày ra
-   menu cập nhật.
+1. Giữ **hai nút VOL ở hông máy** khoảng một giây (khi chưa vào bài thi) — màn
+   hình bày ra menu cập nhật.
 2. Lần đầu, bấm **CÀI** để khai mạng WiFi: máy tự phát một mạng tên `protek.vn`
    mật khẩu `12345678`, điện thoại nối vào rồi mở `192.168.4.1`, chọn mạng WiFi
-   của trung tâm trong danh sách và nhập mật khẩu. Khai một lần là xong.
-3. Những lần sau chỉ cần bấm **BĐ**. Máy tự nối mạng, tự so phiên bản, tự tải và
-   tự nạp. Đang nạp thì đừng rút điện.
+   của trung tâm trong danh sách và nhập mật khẩu. Khai một lần là xong, máy tắt
+   WiFi của nó ngay sau đó.
+3. Những lần sau chỉ cần **giữ nút BĐ**. Máy tự nối mạng, soát từng tệp, tải
+   đúng cái khác rồi tự nạp. Đang nạp thì đừng rút điện.
+
+   Bấm nhanh BĐ chỉ là thoát, không chạy gì — cố ý làm vậy để bấm nhầm không kéo
+   theo việc ghi lại bộ nhớ máy.
 
 Mất điện giữa chừng cũng không sao: bản mới được ghi vào vùng nhớ đang nghỉ, ghi
 xong và kiểm chữ ký xong máy mới đổi sang. Hỏng thì máy vẫn khởi động bằng bản cũ.
