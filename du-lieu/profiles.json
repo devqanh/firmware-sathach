@@ -1,0 +1,2681 @@
+{
+ "format": "topid-profiles",
+ "version": 3,
+ "generated": "2026-12-13",
+ "buttons": [
+  {
+   "id": "xuat_phat",
+   "label": "BĐ",
+   "sub": "Bắt đầu",
+   "color": "green"
+  },
+  {
+   "id": "k1",
+   "label": "1",
+   "sub": "",
+   "color": "num"
+  },
+  {
+   "id": "k2",
+   "label": "2",
+   "sub": "",
+   "color": "num"
+  },
+  {
+   "id": "k3",
+   "label": "3",
+   "sub": "",
+   "color": "num"
+  },
+  {
+   "id": "tiep_theo",
+   "label": "BÀI",
+   "sub": "Bài kế",
+   "color": "blue"
+  },
+  {
+   "id": "k4",
+   "label": "4",
+   "sub": "",
+   "color": "num"
+  },
+  {
+   "id": "k5",
+   "label": "5",
+   "sub": "",
+   "color": "num"
+  },
+  {
+   "id": "k6",
+   "label": "6",
+   "sub": "",
+   "color": "num"
+  },
+  {
+   "id": "ket_thuc",
+   "label": "KT",
+   "sub": "Kết thúc",
+   "color": "green"
+  },
+  {
+   "id": "k7",
+   "label": "7",
+   "sub": "",
+   "color": "num"
+  },
+  {
+   "id": "k8",
+   "label": "8",
+   "sub": "",
+   "color": "num"
+  },
+  {
+   "id": "k9",
+   "label": "9",
+   "sub": "",
+   "color": "num"
+  },
+  {
+   "id": "hoan_tac",
+   "label": "XÓA",
+   "sub": "Hoàn tác",
+   "color": "gray"
+  },
+  {
+   "id": "cai_dat",
+   "label": "CÀI",
+   "sub": "Gói / hạng",
+   "color": "gray"
+  },
+  {
+   "id": "k0",
+   "label": "0",
+   "sub": "",
+   "color": "num"
+  },
+  {
+   "id": "khan_cap",
+   "label": "KC",
+   "sub": "Khẩn cấp",
+   "color": "yellow"
+  },
+  {
+   "id": "rg",
+   "label": "RG",
+   "sub": "Rung giật",
+   "color": "red"
+  },
+  {
+   "id": "cm",
+   "label": "CM",
+   "sub": "Chết máy",
+   "color": "red"
+  },
+  {
+   "id": "vt",
+   "label": "VT",
+   "sub": "Vòng tua",
+   "color": "red"
+  },
+  {
+   "id": "ss",
+   "label": "SS",
+   "sub": "Số k.phù hợp",
+   "color": "red"
+  },
+  {
+   "id": "cl",
+   "label": "CL",
+   "sub": "Choạng lái",
+   "color": "darkred"
+  },
+  {
+   "id": "tn",
+   "label": "TN",
+   "sub": "Tai nạn",
+   "color": "darkred"
+  },
+  {
+   "id": "hl",
+   "label": "HL",
+   "sub": "Hiệu lệnh",
+   "color": "darkred"
+  },
+  {
+   "id": "sq",
+   "label": "SQ",
+   "sub": "Sai quy trình",
+   "color": "darkred"
+  }
+ ],
+ "digits": [
+  "k1",
+  "k2",
+  "k3",
+  "k4",
+  "k5",
+  "k6",
+  "k7",
+  "k8",
+  "k9",
+  "k0"
+ ],
+ "symKeys": [
+  "rg",
+  "cm",
+  "vt",
+  "ss",
+  "cl",
+  "tn",
+  "hl",
+  "sq"
+ ],
+ "guide": {
+  "goi_sa_hinh": "Chế độ sa hình",
+  "goi_dt_cu": "Chế độ đường trường cũ, bốn bài",
+  "goi_dt_2027": "Chế độ đường trường mới, mười hai bài",
+  "hang_B-MT": "Hạng bê, số sàn",
+  "hang_B-AT": "Hạng bê, số tự động",
+  "hang_C1": "Hạng xê một",
+  "hang_C": "Hạng xê",
+  "hang_D1": "Hạng đê một",
+  "hang_D2": "Hạng đê hai",
+  "hang_D": "Hạng đê",
+  "dang_thi_khong_doi": "Đang thi, không đổi được chế độ",
+  "chon_bai": "Chọn bài, bấm số bài thi",
+  "ve_cham_loi": "Về màn hình chấm lỗi",
+  "khong_co_bai": "Không có bài này",
+  "dang_o_bai_nay": "Đang ở bài này",
+  "bai_xuat_phat": "Đây là bài xuất phát, bấm nút bắt đầu để thi lại",
+  "khong_tinh_loi": "Bài này không tính lỗi này",
+  "da_hoan_tac": "Đã hoàn tác",
+  "khong_hoan_tac": "Không có gì để hoàn tác",
+  "da_bo_so": "Đã bỏ số vừa bấm",
+  "bam_kt_lan_nua": "Bấm kết thúc lần nữa để chấm điểm",
+  "chua_thi": "Chưa thi, bấm nút bắt đầu",
+  "dang_thi_giu_bd": "Đang thi, giữ nút bắt đầu để thi lại",
+  "da_huy": "Đã hủy bài thi",
+  "bai_dau": "Đang ở bài đầu",
+  "bai_cuoi": "Đã ở bài cuối, bấm kết thúc",
+  "khong_khan_cap": "Chế độ này không có tình huống khẩn cấp",
+  "het_khan_cap": "Hết tình huống khẩn cấp, tiếp tục bài thi",
+  "dem_gio": "Bắt đầu đếm giờ"
+ },
+ "classes": [
+  {
+   "id": "B-MT",
+   "label": "B-MT",
+   "gear": "MT",
+   "time": 1080,
+   "speed": 24,
+   "shift": "1→2, >24 km/h",
+   "sahinh": [
+    "xp",
+    "dibo",
+    "doc",
+    "vet",
+    "ngatu",
+    "quanhco",
+    "ghepdoc",
+    "ghepngang",
+    "duongsat",
+    "doiso",
+    "kt"
+   ]
+  },
+  {
+   "id": "B-AT",
+   "label": "B-AT",
+   "gear": "AT",
+   "time": 1080,
+   "speed": 24,
+   "shift": "1→2, >24 km/h",
+   "sahinh": [
+    "xp",
+    "dibo",
+    "doc",
+    "vet",
+    "ngatu",
+    "quanhco",
+    "ghepdoc",
+    "ghepngang",
+    "duongsat",
+    "doiso",
+    "kt"
+   ]
+  },
+  {
+   "id": "C1",
+   "label": "C1",
+   "gear": "MT",
+   "time": 1200,
+   "speed": 20,
+   "shift": "2→3, >20 km/h",
+   "sahinh": [
+    "xp",
+    "dibo",
+    "doc",
+    "vet",
+    "ngatu",
+    "quanhco",
+    "ghepdoc",
+    "duongsat",
+    "doiso",
+    "kt"
+   ]
+  },
+  {
+   "id": "C",
+   "label": "C",
+   "gear": "MT",
+   "time": 1200,
+   "speed": 20,
+   "shift": "2→3, >20 km/h",
+   "sahinh": [
+    "xp",
+    "dibo",
+    "doc",
+    "vet",
+    "ngatu",
+    "quanhco",
+    "ghepngang",
+    "duongsat",
+    "doiso",
+    "kt"
+   ]
+  },
+  {
+   "id": "D1",
+   "label": "D1",
+   "gear": "MT",
+   "time": 900,
+   "speed": 24,
+   "shift": "2→3, >24 km/h",
+   "sahinh": [
+    "xp",
+    "dibo",
+    "doc",
+    "vet",
+    "ngatu",
+    "quanhco",
+    "ghepngang",
+    "duongsat",
+    "doiso",
+    "kt"
+   ]
+  },
+  {
+   "id": "D2",
+   "label": "D2",
+   "gear": "MT",
+   "time": 900,
+   "speed": 24,
+   "shift": "2→3, >24 km/h",
+   "sahinh": [
+    "xp",
+    "dibo",
+    "doc",
+    "vet",
+    "ngatu",
+    "quanhco",
+    "ghepngang",
+    "duongsat",
+    "doiso",
+    "kt"
+   ]
+  },
+  {
+   "id": "D",
+   "label": "D",
+   "gear": "MT",
+   "time": 1200,
+   "speed": 20,
+   "shift": "2→3, >20 km/h",
+   "sahinh": [
+    "xp",
+    "dibo",
+    "doc",
+    "vet",
+    "ngatu",
+    "quanhco",
+    "ghepngang",
+    "duongsat",
+    "doiso",
+    "kt"
+   ]
+  }
+ ],
+ "profiles": [
+  {
+   "id": "sa_hinh",
+   "label": "SA HÌNH",
+   "tag": "SA HÌNH",
+   "note": "TT 12/2025 · TT 108/2026",
+   "nav": "route",
+   "startScore": 100,
+   "passScore": 80,
+   "stopBelowPass": true,
+   "startClips": [
+    "bat_dau_thi"
+   ],
+   "nextPrefix": [],
+   "passClips": [
+    "thi_dat"
+   ],
+   "failClips": [
+    "thi_truot"
+   ],
+   "dqClips": [
+    "ban_bi_truat_quyen_thi"
+   ],
+   "overtime": {
+    "everySec": 3,
+    "pts": 1,
+    "clip": "qua_tong_thoi_gian",
+    "label": "Quá tổng thời gian"
+   },
+   "lessonTimers": true,
+   "common": [
+    {
+     "btn": "chet_may",
+     "label": "Xe bị chết máy",
+     "clip": "chet_may",
+     "pts": 5,
+     "sym": "cm",
+     "key": "cm",
+     "s": "Chết máy"
+    },
+    {
+     "btn": "toc_do",
+     "label": "Tốc độ động cơ quá 4000 v/ph",
+     "clip": "vong_tua_dong_co_qua_muc",
+     "pts": 5,
+     "sym": "vt",
+     "key": "vt",
+     "s": "Vòng tua >4000"
+    },
+    {
+     "btn": "toc_do",
+     "label": "Xe chạy quá tốc độ (mỗi 3 giây)",
+     "clip": "di_qua_toc_do",
+     "pts": 1,
+     "key": "so",
+     "s": "Quá tốc độ"
+    },
+    {
+     "btn": "rung_giat",
+     "label": "Xe rung giật (nhắc, không trừ)",
+     "clip": "xe_bi_rung_giat_manh",
+     "pts": 0,
+     "sym": "rg",
+     "key": "rg",
+     "s": "Rung giật"
+    },
+    {
+     "btn": "sai_bai",
+     "label": "Đi sai quy trình / sai hình",
+     "clip": "ban_da_di_sai_quy_trinh_thi",
+     "dq": true,
+     "sym": "sq",
+     "key": "sq",
+     "s": "Sai quy trình"
+    },
+    {
+     "btn": "dinh_chi",
+     "label": "Đình chỉ: lên vỉa hè / gây tai nạn",
+     "clip": "ban_bi_truat_quyen_thi",
+     "dq": true,
+     "noDqClip": true,
+     "sym": "tn",
+     "key": "tn",
+     "s": "Vỉa hè / tai nạn"
+    }
+   ],
+   "lessons": {
+    "xp": {
+     "name": "Xuất phát",
+     "short": "XUẤT PHÁT",
+     "abbr": "XP",
+     "announce": [
+      "xuat_phat"
+     ],
+     "desc": "Thắt dây, xi nhan trái, qua vạch trong 20 giây",
+     "errors": [
+      {
+       "btn": "loi_khac",
+       "label": "Không thắt dây an toàn",
+       "clip": "khong_that_day_an_toan",
+       "pts": 5,
+       "key": "so",
+       "s": "Dây an toàn"
+      },
+      {
+       "btn": "xi_nhan",
+       "label": "Không bật xi nhan trái",
+       "clip": "khong_xi_nhan_trai",
+       "pts": 5,
+       "key": "so",
+       "s": "Không bật xi nhan trái"
+      },
+      {
+       "btn": "xi_nhan",
+       "label": "Không tắt xi nhan trái (sau 5 m)",
+       "clip": "khong_tat_xi_nhan",
+       "pts": 5,
+       "long": true,
+       "key": "so",
+       "s": "Không tắt xi nhan trái"
+      },
+      {
+       "btn": "qua_gio",
+       "label": "Quá 20 giây chưa qua vạch xuất phát",
+       "clip": "da_qua_20_giay",
+       "pts": 5,
+       "after": 20,
+       "key": "auto",
+       "s": "Quá 20 giây"
+      },
+      {
+       "btn": "qua_gio",
+       "label": "Quá 30 giây chưa qua vạch xuất phát",
+       "clip": "da_qua_30_giay",
+       "dq": true,
+       "after": 30,
+       "key": "auto",
+       "s": "Quá 30 giây"
+      }
+     ]
+    },
+    "dibo": {
+     "name": "Dừng xe nhường đường cho người đi bộ",
+     "short": "NGƯỜI ĐI BỘ",
+     "abbr": "DB",
+     "desc": "Dừng xe cách vạch dừng không quá 500 mm",
+     "announce": [
+      "dung_xe_nhuong_duong_cho_nguoi_di_bo"
+     ],
+     "errors": [
+      {
+       "btn": "khong_dung",
+       "label": "Không dừng xe ở vạch dừng",
+       "clip": "khong_dung_xe",
+       "pts": 5,
+       "key": "so",
+       "s": "Không dừng"
+      },
+      {
+       "btn": "thieu_vach",
+       "label": "Dừng xe chưa đến vạch (>500 mm)",
+       "clip": "dung_xe_chua_den_vi_tri",
+       "pts": 5,
+       "key": "so",
+       "s": "Chưa tới vạch"
+      },
+      {
+       "btn": "qua_vach",
+       "label": "Dừng xe quá vạch dừng",
+       "clip": "dung_xe_qua_vi_tri",
+       "pts": 5,
+       "key": "so",
+       "s": "Quá vạch"
+      }
+     ]
+    },
+    "doc": {
+     "name": "Dừng và khởi hành xe ngang dốc",
+     "short": "NGANG DỐC",
+     "abbr": "DD",
+     "desc": "Dừng ≤500 mm, khởi hành trong 30 s, không tụt dốc",
+     "announce": [
+      "dung_va_khoi_hanh_xe_ngang_doc"
+     ],
+     "clock": "mark",
+     "errors": [
+      {
+       "btn": "khong_dung",
+       "label": "Không dừng xe ở vạch dừng",
+       "clip": "khong_dung_xe",
+       "dq": true,
+       "key": "so",
+       "s": "Không dừng"
+      },
+      {
+       "btn": "thieu_vach",
+       "label": "Dừng xe chưa đến vạch (>500 mm)",
+       "clip": "dung_xe_chua_den_vi_tri",
+       "pts": 5,
+       "key": "so",
+       "s": "Chưa tới vạch"
+      },
+      {
+       "btn": "qua_vach",
+       "label": "Dừng xe quá vạch dừng",
+       "clip": "dung_xe_qua_vi_tri",
+       "dq": true,
+       "key": "so",
+       "s": "Quá vạch"
+      },
+      {
+       "btn": "qua_gio",
+       "label": "Quá 30 giây không khởi hành",
+       "clip": "da_qua_30_giay",
+       "dq": true,
+       "after": 30,
+       "key": "auto",
+       "s": "Quá 30 giây"
+      },
+      {
+       "btn": "loi_khac",
+       "label": "Xe tụt dốc quá 500 mm",
+       "clip": "xe_tut_doc_qua_khoang_cach_quy_dinh",
+       "dq": true,
+       "key": "so",
+       "s": "Tụt dốc >500 mm"
+      },
+      {
+       "btn": "moc",
+       "label": "Xe đã dừng: bắt đầu đếm 30 giây",
+       "soft": "Xe dừng · đếm 30 giây",
+       "mark": true,
+       "key": "so",
+       "s": "Xe dừng · đếm 30 giây"
+      }
+     ]
+    },
+    "vet": {
+     "name": "Qua vệt bánh xe và đường vòng vuông góc",
+     "short": "VỆT BÁNH XE",
+     "abbr": "VG",
+     "desc": "Bánh xe qua vệt, không đè vạch, trong 2 phút",
+     "announce": [
+      "qua_vet_banh_xe_va_duong_vong_vuong_goc"
+     ],
+     "errors": [
+      {
+       "btn": "de_vach",
+       "label": "Bánh xe đè vạch (mỗi lần / mỗi 5 giây)",
+       "clip": "banh_xe_de_vach",
+       "pts": 5,
+       "key": "so",
+       "s": "Đè vạch"
+      },
+      {
+       "btn": "qua_gio",
+       "label": "Quá 2 phút (cứ 2 phút)",
+       "clip": "qua_thoi_gian_mot_bai",
+       "pts": 5,
+       "every": 120,
+       "key": "auto",
+       "s": "Quá 2 phút"
+      },
+      {
+       "btn": "loi_khac",
+       "label": "Bánh xe không qua vệt bánh xe",
+       "clip": "khong_di_qua_vet_banh_xe",
+       "dq": true,
+       "key": "so",
+       "s": "Không qua vệt"
+      }
+     ]
+    },
+    "ngatu": {
+     "name": "Qua ngã tư có tín hiệu điều khiển giao thông",
+     "short": "NGÃ TƯ",
+     "abbr": "NT",
+     "desc": "Đỏ: dừng ≤500 mm, xi nhan khi rẽ, qua trong 20 s",
+     "announce": [
+      "qua_nga_tu_co_tin_hieu_dieu_khien_giao_thong"
+     ],
+     "clock": "mark",
+     "errors": [
+      {
+       "btn": "loi_khac",
+       "label": "Vượt đèn đỏ",
+       "clip": "vuot_den_do",
+       "pts": 10,
+       "key": "so",
+       "s": "Vượt đèn đỏ"
+      },
+      {
+       "btn": "qua_vach",
+       "label": "Dừng xe quá vạch dừng",
+       "clip": "dung_xe_qua_vi_tri",
+       "pts": 5,
+       "key": "so",
+       "s": "Quá vạch"
+      },
+      {
+       "btn": "thieu_vach",
+       "label": "Dừng xe chưa đến vạch (>500 mm)",
+       "clip": "dung_xe_chua_den_vi_tri",
+       "pts": 5,
+       "key": "so",
+       "s": "Chưa tới vạch"
+      },
+      {
+       "btn": "xi_nhan",
+       "label": "Không bật xi nhan khi rẽ",
+       "clip": "khong_bat_th",
+       "pts": 5,
+       "key": "so",
+       "s": "Không bật xi nhan khi rẽ"
+      },
+      {
+       "btn": "xi_nhan",
+       "label": "Không tắt xi nhan",
+       "clip": "khong_tat_th",
+       "pts": 5,
+       "long": true,
+       "key": "so",
+       "s": "Không tắt xi nhan"
+      },
+      {
+       "btn": "qua_gio",
+       "label": "Quá 20 giây không qua ngã tư",
+       "clip": "da_qua_20_giay",
+       "pts": 5,
+       "after": 20,
+       "key": "auto",
+       "s": "Quá 20 giây"
+      },
+      {
+       "btn": "qua_gio",
+       "label": "Quá 30 giây không qua ngã tư",
+       "clip": "da_qua_30_giay",
+       "dq": true,
+       "after": 30,
+       "key": "auto",
+       "s": "Quá 30 giây"
+      },
+      {
+       "btn": "loi_khac",
+       "label": "Vi phạm vạch kẻ đường",
+       "clip": "vi_pham_quy_tac_giao_thong_duong_bo",
+       "dq": true,
+       "key": "so",
+       "s": "Vi phạm vạch kẻ"
+      },
+      {
+       "btn": "loi_khac",
+       "label": "Đi sai đường",
+       "clip": "x/di_sai_duong",
+       "dq": true,
+       "key": "so",
+       "s": "Đi sai đường"
+      },
+      {
+       "btn": "moc",
+       "label": "Đèn xanh: bắt đầu đếm 20 giây",
+       "soft": "Đèn xanh · đếm 20 giây",
+       "mark": true,
+       "key": "so",
+       "s": "Đèn xanh · đếm 20 giây"
+      }
+     ]
+    },
+    "quanhco": {
+     "name": "Qua đường vòng quanh co",
+     "short": "QUANH CO",
+     "abbr": "QC",
+     "desc": "Không đè vạch, hoàn thành trong 2 phút",
+     "announce": [
+      "duong_vong_quanh_co"
+     ],
+     "errors": [
+      {
+       "btn": "de_vach",
+       "label": "Bánh xe đè vạch (mỗi lần / mỗi 5 giây)",
+       "clip": "banh_xe_de_vach",
+       "pts": 5,
+       "key": "so",
+       "s": "Đè vạch"
+      },
+      {
+       "btn": "qua_gio",
+       "label": "Quá 2 phút (cứ 2 phút)",
+       "clip": "qua_thoi_gian_mot_bai",
+       "pts": 5,
+       "every": 120,
+       "key": "auto",
+       "s": "Quá 2 phút"
+      }
+     ]
+    },
+    "ghepdoc": {
+     "name": "Ghép xe dọc vào nơi đỗ",
+     "short": "GHÉP DỌC",
+     "abbr": "GD",
+     "desc": "Lùi vào nơi đỗ đúng vị trí, trong 2 phút",
+     "announce": [
+      "ghep_xe_doc_vao_noi_do"
+     ],
+     "errors": [
+      {
+       "btn": "de_vach",
+       "label": "Bánh xe đè vạch (mỗi lần / mỗi 5 giây)",
+       "clip": "banh_xe_de_vach",
+       "pts": 5,
+       "key": "so",
+       "s": "Đè vạch"
+      },
+      {
+       "btn": "thieu_vach",
+       "label": "Ghép xe chưa đúng vị trí",
+       "clip": "ghep_xe_chua_dung_vi_tri",
+       "pts": 5,
+       "key": "so",
+       "s": "Ghép sai vị trí"
+      },
+      {
+       "btn": "qua_gio",
+       "label": "Quá 2 phút (cứ 2 phút)",
+       "clip": "qua_thoi_gian_mot_bai",
+       "pts": 5,
+       "every": 120,
+       "key": "auto",
+       "s": "Quá 2 phút"
+      },
+      {
+       "btn": "loi_khac",
+       "label": "Không ghép được xe (thân xe ngoài nơi đỗ)",
+       "clip": "khong_ghep_xe",
+       "dq": true,
+       "key": "so",
+       "s": "Không ghép được"
+      }
+     ]
+    },
+    "ghepngang": {
+     "name": "Ghép xe ngang vào nơi đỗ",
+     "short": "GHÉP NGANG",
+     "abbr": "GN",
+     "desc": "Lùi vào nơi đỗ đúng vị trí, trong 2 phút",
+     "announce": [
+      "ghep_xe_ngang_vao_noi_do"
+     ],
+     "errors": [
+      {
+       "btn": "de_vach",
+       "label": "Bánh xe đè vạch (mỗi lần / mỗi 5 giây)",
+       "clip": "banh_xe_de_vach",
+       "pts": 5,
+       "key": "so",
+       "s": "Đè vạch"
+      },
+      {
+       "btn": "thieu_vach",
+       "label": "Ghép xe chưa đúng vị trí",
+       "clip": "ghep_xe_chua_dung_vi_tri",
+       "pts": 5,
+       "key": "so",
+       "s": "Ghép sai vị trí"
+      },
+      {
+       "btn": "qua_gio",
+       "label": "Quá 2 phút (cứ 2 phút)",
+       "clip": "qua_thoi_gian_mot_bai",
+       "pts": 5,
+       "every": 120,
+       "key": "auto",
+       "s": "Quá 2 phút"
+      },
+      {
+       "btn": "loi_khac",
+       "label": "Không ghép được xe (thân xe ngoài nơi đỗ)",
+       "clip": "khong_ghep_xe",
+       "dq": true,
+       "key": "so",
+       "s": "Không ghép được"
+      }
+     ]
+    },
+    "duongsat": {
+     "name": "Tạm dừng ở chỗ có đường sắt chạy qua",
+     "short": "ĐƯỜNG SẮT",
+     "abbr": "DS",
+     "desc": "Dừng xe cách vạch dừng không quá 500 mm",
+     "announce": [
+      "duong_sat"
+     ],
+     "errors": [
+      {
+       "btn": "khong_dung",
+       "label": "Không dừng xe ở vạch dừng",
+       "clip": "khong_dung_xe",
+       "pts": 5,
+       "key": "so",
+       "s": "Không dừng"
+      },
+      {
+       "btn": "thieu_vach",
+       "label": "Dừng xe chưa đến vạch (>500 mm)",
+       "clip": "dung_xe_chua_den_vi_tri",
+       "pts": 5,
+       "key": "so",
+       "s": "Chưa tới vạch"
+      },
+      {
+       "btn": "qua_vach",
+       "label": "Dừng xe quá vạch dừng",
+       "clip": "dung_xe_qua_vi_tri",
+       "pts": 5,
+       "key": "so",
+       "s": "Quá vạch"
+      }
+     ]
+    },
+    "doiso": {
+     "name": "Thay đổi số trên đường bằng",
+     "short": "ĐỔI SỐ",
+     "abbr": "TS",
+     "desc": "25 m đầu: {shift}; 25 m sau: về số, giảm tốc",
+     "announce": [
+      "thay_doi_so_tren_duong_thang"
+     ],
+     "errors": [
+      {
+       "btn": "sai_so",
+       "label": "Không thay đổi số đúng quy định",
+       "clip": "khong_thay_doi_so_dung_quy_dinh",
+       "pts": 5,
+       "gear": "MT",
+       "key": "so",
+       "s": "Sai số"
+      },
+      {
+       "btn": "toc_do",
+       "label": "Không đạt tốc độ quy định",
+       "clip": "khong_dat_toc_do_dung_quy_dinh",
+       "pts": 5,
+       "key": "so",
+       "s": "Không đạt tốc độ"
+      },
+      {
+       "btn": "qua_gio",
+       "label": "Quá 2 phút (cứ 2 phút)",
+       "clip": "qua_thoi_gian_mot_bai",
+       "pts": 5,
+       "every": 120,
+       "key": "auto",
+       "s": "Quá 2 phút"
+      }
+     ]
+    },
+    "kt": {
+     "name": "Kết thúc",
+     "short": "KẾT THÚC",
+     "abbr": "KT",
+     "announce": [
+      "ket_thuc"
+     ],
+     "desc": "Bật xi nhan phải, qua vạch kết thúc",
+     "errors": [
+      {
+       "btn": "xi_nhan",
+       "label": "Không bật xi nhan phải",
+       "clip": "khong_xi_nhan_phai",
+       "pts": 5,
+       "key": "so",
+       "s": "Không bật xi nhan phải"
+      },
+      {
+       "btn": "loi_khac",
+       "label": "Không qua vạch kết thúc",
+       "clip": "ban_da_di_sai_quy_trinh_thi",
+       "dq": true,
+       "key": "so",
+       "s": "Không qua vạch KT"
+      }
+     ]
+    }
+   },
+   "emergency": {
+    "name": "Tình huống khẩn cấp",
+    "short": "KHẨN CẤP",
+    "desc": "Phanh trong 3 s, bật đèn khẩn cấp trong 5 s",
+    "announce": [
+     "am_thanh_khancap"
+    ],
+    "errors": [
+     {
+      "btn": "khong_dung",
+      "label": "Không dừng xe trong 3 giây",
+      "clip": "khong_tuan_thu_dung_tin_hieu_khan_cap",
+      "pts": 10,
+      "key": "so",
+      "s": "Không dừng 3 giây"
+     },
+     {
+      "btn": "xi_nhan",
+      "label": "Không bật đèn khẩn cấp trong 5 giây",
+      "clip": "khong_tuan_thu_dung_tin_hieu_khan_cap",
+      "pts": 10,
+      "key": "so",
+      "s": "Không bật đèn khẩn cấp trong 5 giây"
+     },
+     {
+      "btn": "loi_khac",
+      "label": "Không tắt đèn khẩn cấp trước khi đi tiếp",
+      "clip": "khong_tuan_thu_dung_tin_hieu_khan_cap",
+      "pts": 10,
+      "key": "so",
+      "s": "Không tắt đèn KC"
+     }
+    ]
+   }
+  },
+  {
+   "id": "dt_cu",
+   "label": "ĐƯỜNG TRƯỜNG CŨ",
+   "tag": "ĐT CŨ",
+   "note": "TT 12/2025 · đến 28/02/2027",
+   "startScore": 100,
+   "passScore": 80,
+   "stopBelowPass": true,
+   "cmdAnnounce": true,
+   "startClips": [
+    "th_chuanbi"
+   ],
+   "passClips": [
+    "th_thi_dat"
+   ],
+   "failClips": [
+    "th_thi_truot"
+   ],
+   "dqClips": [
+    "th_thi_truot"
+   ],
+   "common": [
+    {
+     "btn": "rung_giat",
+     "label": "Xe bị rung giật mạnh",
+     "clip": "th_c_xe_bi_rung_giat_manh",
+     "pts": 5,
+     "sym": "rg",
+     "key": "rg",
+     "s": "Xe bị rung giật mạnh"
+    },
+    {
+     "btn": "chet_may",
+     "label": "Xe bị chết máy",
+     "clip": "th_c_xe_bi_chet_may",
+     "pts": 5,
+     "sym": "cm",
+     "key": "cm",
+     "s": "Chết máy"
+    },
+    {
+     "btn": "toc_do",
+     "label": "Tốc độ động cơ quá 4000 v/ph",
+     "clip": "th_c_qua_vong_tua_dong_co",
+     "pts": 5,
+     "sym": "vt",
+     "key": "vt",
+     "s": "Vòng tua >4000"
+    },
+    {
+     "btn": "sai_so",
+     "label": "Số 3 trở lên khi dưới 20 km/h (mỗi 3 giây)",
+     "clip": "th_c_su_dung_tay_so_khong_phu_hop",
+     "pts": 2,
+     "sym": "ss",
+     "key": "ss",
+     "s": "Số cao khi chậm"
+    },
+    {
+     "btn": "qua_vach",
+     "label": "Vi phạm quy tắc giao thông đường bộ",
+     "clip": "th_c_vi_pham_quy_tac_giao_thong_duong_bo",
+     "pts": 10,
+     "key": "so",
+     "s": "Vi phạm luật GT"
+    },
+    {
+     "btn": "de_vach",
+     "label": "Xe choạng lái / lấn làn khi chuyển số",
+     "clip": "th_c_xe_choang_lai",
+     "dq": true,
+     "sym": "cl",
+     "key": "cl",
+     "s": "Choạng lái"
+    },
+    {
+     "btn": "dinh_chi",
+     "label": "Xử lý tình huống không hợp lý gây tai nạn",
+     "clip": "th_c_xu_ly_tinh_huong_khong_hop_ly_tai_nan",
+     "dq": true,
+     "sym": "tn",
+     "key": "tn",
+     "s": "Gây tai nạn"
+    },
+    {
+     "btn": "hieu_lenh",
+     "label": "Không thực hiện hiệu lệnh sát hạch viên",
+     "clip": "th_c_ko_thuc_hien_hieu_lenh_sat_hach_vien",
+     "dq": true,
+     "sym": "hl",
+     "key": "hl",
+     "s": "Không theo hiệu lệnh"
+    },
+    {
+     "btn": "sai_bai",
+     "label": "Đi sai quy trình",
+     "clip": "ban_da_di_sai_quy_trinh_thi",
+     "dq": true,
+     "sym": "sq",
+     "key": "sq",
+     "s": "Đi sai quy trình"
+    }
+   ],
+   "lessons": {
+    "bd": {
+     "name": "Xuất phát",
+     "short": "XUẤT PHÁT",
+     "abbr": "XP",
+     "pick": 0,
+     "announce": [
+      "th_bd_bat_dau_thi"
+     ],
+     "desc": "Dây an toàn, xi nhan trái, nhả phanh, 15 m số 3",
+     "errors": [
+      {
+       "btn": "loi_khac",
+       "label": "Không thắt dây an toàn",
+       "clip": "th_bd_khong_that_day_an_toan",
+       "pts": 5,
+       "key": "so",
+       "s": "Dây an toàn"
+      },
+      {
+       "btn": "xi_nhan",
+       "label": "Không bật xi nhan trái",
+       "clip": "th_bd_khong_bat_den_xi_nhan_trai",
+       "pts": 5,
+       "key": "so",
+       "s": "Không bật xi nhan trái"
+      },
+      {
+       "btn": "xi_nhan",
+       "label": "Không tắt xi nhan trái",
+       "clip": "th_bd_khong_tat_den_xi_nhan_trai",
+       "pts": 5,
+       "long": true,
+       "key": "so",
+       "s": "Không tắt xi nhan trái"
+      },
+      {
+       "btn": "loi_khac",
+       "label": "Không nhả hết phanh tay / khởi hành không êm",
+       "clip": "th_bd_khong_nha_het_phanh_tay",
+       "pts": 5,
+       "key": "so",
+       "s": "Phanh tay / khởi hành"
+      },
+      {
+       "btn": "sai_so",
+       "label": "Trong 15 m không tăng lên số 3",
+       "clip": "th_bd_khong_tang_dung_so_toc_do_theo_quy_dinh",
+       "pts": 5,
+       "gear": "MT",
+       "key": "so",
+       "s": "15 m chưa lên số 3"
+      },
+      {
+       "btn": "qua_gio",
+       "label": "Quá 30 giây không xuất phát",
+       "clip": "th_bd_qua_30_giay",
+       "dq": true,
+       "key": "so",
+       "s": "Quá 30 giây"
+      }
+     ]
+    },
+    "tang": {
+     "name": "Tăng số, tăng tốc độ",
+     "short": "TĂNG SỐ",
+     "abbr": "TS",
+     "pick": 1,
+     "desc": "Trong 100 m: lên 1 số, tăng ≥5 km/h",
+     "announce": [
+      "th_tds_tang_so_tang_toc_do"
+     ],
+     "errors": [
+      {
+       "btn": "sai_so",
+       "label": "Không tăng đúng số quy định (100 m)",
+       "clip": "th_tds_khong_tang_dung_so_quy_dinh",
+       "pts": 5,
+       "key": "so",
+       "s": "Không tăng số"
+      },
+      {
+       "btn": "toc_do",
+       "label": "Không tăng đủ tốc độ (5 km/h)",
+       "clip": "th_tds_khong_dat_toc_do_quy_dinh",
+       "pts": 5,
+       "key": "so",
+       "s": "Không tăng tốc"
+      },
+      {
+       "btn": "loi_khac",
+       "label": "Tăng số sai",
+       "clip": "th_tds_tang_so_sai",
+       "pts": 5,
+       "key": "so",
+       "s": "Tăng số sai"
+      }
+     ]
+    },
+    "giam": {
+     "name": "Giảm số, giảm tốc độ",
+     "short": "GIẢM SỐ",
+     "abbr": "GS",
+     "pick": 2,
+     "desc": "Trong 100 m: xuống 1 số, giảm ≥5 km/h",
+     "announce": [
+      "th_tds_giamso_giamtocdo"
+     ],
+     "errors": [
+      {
+       "btn": "sai_so",
+       "label": "Không giảm đúng số quy định (100 m)",
+       "clip": "th_tds_khong_giam_dung_so_quy_dinh",
+       "pts": 5,
+       "key": "so",
+       "s": "Không giảm số"
+      },
+      {
+       "btn": "toc_do",
+       "label": "Không giảm đủ tốc độ (5 km/h)",
+       "clip": "th_tds_khong_dat_toc_do_quy_dinh",
+       "pts": 5,
+       "key": "so",
+       "s": "Không giảm tốc"
+      },
+      {
+       "btn": "loi_khac",
+       "label": "Giảm số sai",
+       "clip": "giam_so_sai",
+       "pts": 5,
+       "key": "so",
+       "s": "Giảm số sai"
+      }
+     ]
+    },
+    "kt": {
+     "name": "Kết thúc",
+     "short": "KẾT THÚC",
+     "abbr": "KT",
+     "pick": 3,
+     "announce": [
+      "th_kt_ket_thuc"
+     ],
+     "desc": "Xi nhan phải, về số 0/P, kéo phanh tay",
+     "errors": [
+      {
+       "btn": "xi_nhan",
+       "label": "Không bật xi nhan phải",
+       "clip": "th_kt_khong_bat_den_xi_nhan_phai",
+       "pts": 5,
+       "key": "so",
+       "s": "Không bật xi nhan phải"
+      },
+      {
+       "btn": "xi_nhan",
+       "label": "Không tắt xi nhan phải",
+       "clip": "th_kt_khong_tat_den_xi_nhan_phai",
+       "pts": 5,
+       "long": true,
+       "key": "so",
+       "s": "Không tắt xi nhan phải"
+      },
+      {
+       "btn": "loi_khac",
+       "label": "Không kéo phanh tay",
+       "clip": "th_kt_khong_keo_phanh_tay",
+       "pts": 5,
+       "key": "so",
+       "s": "Không kéo phanh tay"
+      },
+      {
+       "btn": "sai_so",
+       "label": "Không về số 0",
+       "clip": "th_kt_khong_ve_duoc_so_0",
+       "pts": 5,
+       "gear": "MT",
+       "key": "so",
+       "s": "Không về số 0"
+      },
+      {
+       "btn": "sai_so",
+       "label": "Không về số P",
+       "clip": "th_kt_khong_ve_duoc_so_p",
+       "pts": 5,
+       "gear": "AT",
+       "key": "so",
+       "s": "Không về số P"
+      }
+     ]
+    }
+   },
+   "nav": "free",
+   "cycle": true,
+   "first": "bd",
+   "middle": [
+    "tang",
+    "giam"
+   ],
+   "end": "kt"
+  },
+  {
+   "id": "dt_2027",
+   "label": "ĐƯỜNG TRƯỜNG 2027",
+   "tag": "ĐT 2027",
+   "note": "TT 108/2026 · từ 01/3/2027",
+   "flexible": true,
+   "cmdAnnounce": true,
+   "startScore": 100,
+   "passScore": 80,
+   "stopBelowPass": true,
+   "startClips": [],
+   "passClips": [
+    "dtv2/SYS_DAT"
+   ],
+   "failClips": [
+    "dtv2/SYS_TRUOT"
+   ],
+   "dqClips": [
+    "dtv2/SYS_TRUOT"
+   ],
+   "common": [
+    {
+     "btn": "sai_bai",
+     "label": "Đi sai quy trình",
+     "clip": "ban_da_di_sai_quy_trinh_thi",
+     "dq": true,
+     "sym": "sq",
+     "key": "sq",
+     "s": "Đi sai quy trình"
+    },
+    {
+     "btn": "dinh_chi",
+     "label": "Gây tai nạn / đình chỉ",
+     "clip": "dtv2/LC05",
+     "dq": true,
+     "sym": "tn",
+     "key": "tn",
+     "s": "Gây tai nạn / đình chỉ"
+    }
+   ],
+   "lessons": {
+    "BAI01": {
+     "name": "Kiểm tra an toàn xe và xuất phát",
+     "short": "XUẤT PHÁT",
+     "abbr": "1",
+     "desc": "KT quanh xe, dây, xi nhan trái, 15 m tăng số",
+     "announce": [
+      "dtv2/BAI01"
+     ],
+     "pick": 0,
+     "errors": [
+      {
+       "btn": "E_KT_QUANHXE",
+       "label": "Không kiểm tra xung quanh xe",
+       "clip": "dtv2/E_KT_QUANHXE",
+       "soft": "Không KT quanh xe",
+       "pts": 5,
+       "key": "so",
+       "s": "Không KT quanh xe"
+      },
+      {
+       "btn": "E_KT_HETHONG",
+       "label": "Không kiểm tra hệ thống đèn còi phanh lái gạt mưa gương chiếu hậu",
+       "clip": "dtv2/E_KT_HETHONG",
+       "soft": "Không KT đèn còi phanh",
+       "pts": 5,
+       "key": "so",
+       "s": "Không KT đèn còi phanh"
+      },
+      {
+       "btn": "E_TUTHE",
+       "label": "Điều chỉnh tư thế ngồi không phù hợp",
+       "clip": "dtv2/E_TUTHE",
+       "soft": "Tư thế ngồi",
+       "pts": 5,
+       "key": "so",
+       "s": "Tư thế ngồi"
+      },
+      {
+       "btn": "E_DAYANTOAN",
+       "label": "Không thắt dây an toàn",
+       "clip": "dtv2/E_DAYANTOAN",
+       "soft": "Dây an toàn",
+       "pts": 10,
+       "key": "so",
+       "s": "Dây an toàn"
+      },
+      {
+       "btn": "E_XN_KHONG_BAT",
+       "label": "Không bật xi nhan",
+       "clip": "dtv2/E_XN_KHONG_BAT",
+       "soft": "Không bật xi nhan",
+       "pts": 10,
+       "key": "so",
+       "s": "Không bật xi nhan"
+      },
+      {
+       "btn": "E_XN_KHONG_TAT",
+       "label": "Không tắt xi nhan",
+       "clip": "dtv2/E_XN_KHONG_TAT",
+       "soft": "Không tắt xi nhan",
+       "pts": 10,
+       "key": "so",
+       "s": "Không tắt xi nhan"
+      },
+      {
+       "btn": "E_PHANHDO_KHOIHANH",
+       "label": "Không nhả hết phanh tay",
+       "clip": "dtv2/E_PHANHDO_KHOIHANH",
+       "soft": "Không nhả phanh tay",
+       "pts": 5,
+       "key": "so",
+       "s": "Không nhả phanh tay"
+      },
+      {
+       "btn": "E_15M_TANGSO",
+       "label": "Không tăng được số",
+       "clip": "dtv2/E_15M_TANGSO",
+       "soft": "15 m chưa tăng số",
+       "pts": 5,
+       "key": "so",
+       "s": "15 m chưa tăng số"
+      },
+      {
+       "btn": "E_KTANTOAN_XP",
+       "label": "Không thực hiện việc kiểm tra an toàn trước khi xuất phát",
+       "clip": "dtv2/E_KTANTOAN_XP",
+       "soft": "Không KT an toàn XP",
+       "dq": true,
+       "key": "so",
+       "s": "Không KT an toàn XP"
+      },
+      {
+       "btn": "E_QUA30GIAY",
+       "label": "Quá ba mươi giây chưa xuất phát",
+       "clip": "dtv2/E_QUA30GIAY",
+       "soft": "Quá 30 giây",
+       "dq": true,
+       "key": "so",
+       "s": "Quá 30 giây"
+      },
+      {
+       "btn": "LC01",
+       "label": "Xe bị rung giật mạnh",
+       "clip": "dtv2/LC01",
+       "soft": "Rung giật",
+       "sym": "rg",
+       "pts": 5,
+       "key": "rg",
+       "s": "Rung giật"
+      }
+     ]
+    },
+    "BAI02": {
+     "name": "Tăng tốc vượt xe",
+     "short": "VƯỢT XE",
+     "abbr": "2",
+     "desc": "Báo hiệu, xi nhan trái, giữ khoảng cách",
+     "announce": [
+      "dtv2/BAI02"
+     ],
+     "pick": 1,
+     "errors": [
+      {
+       "btn": "E_BAOHIEU_VUOT",
+       "label": "Không báo tín hiệu vượt",
+       "clip": "dtv2/E_BAOHIEU_VUOT",
+       "soft": "Không báo hiệu vượt",
+       "pts": 5,
+       "key": "so",
+       "s": "Không báo hiệu vượt"
+      },
+      {
+       "btn": "E_KHOANGCACH",
+       "label": "Không giữ khoảng cách an toàn",
+       "clip": "dtv2/E_KHOANGCACH",
+       "soft": "Không giữ khoảng cách",
+       "pts": 5,
+       "key": "so",
+       "s": "Không giữ khoảng cách"
+      },
+      {
+       "btn": "E_VUOT_CHUATINHIEU",
+       "label": "Vượt xe khi chưa có tín hiệu nhường",
+       "clip": "dtv2/E_VUOT_CHUATINHIEU",
+       "soft": "Vượt khi chưa cho phép",
+       "pts": 5,
+       "key": "so",
+       "s": "Vượt khi chưa cho phép"
+      },
+      {
+       "btn": "E_QUANSAT_GUONG",
+       "label": "Không quan sát gương chiếu hậu",
+       "clip": "dtv2/E_QUANSAT_GUONG",
+       "soft": "Không quan sát gương",
+       "pts": 5,
+       "key": "so",
+       "s": "Không quan sát gương"
+      },
+      {
+       "btn": "E_XN_KHONG_BAT",
+       "label": "Không bật xi nhan",
+       "clip": "dtv2/E_XN_KHONG_BAT",
+       "soft": "Không bật xi nhan",
+       "pts": 10,
+       "key": "so",
+       "s": "Không bật xi nhan"
+      },
+      {
+       "btn": "E_XN_KHONG_TAT",
+       "label": "Không tắt xi nhan",
+       "clip": "dtv2/E_XN_KHONG_TAT",
+       "soft": "Không tắt xi nhan",
+       "pts": 10,
+       "key": "so",
+       "s": "Không tắt xi nhan"
+      },
+      {
+       "btn": "E_CHOANGLAI_VUOT",
+       "label": "Xe choạng lái khi vượt",
+       "clip": "dtv2/E_CHOANGLAI_VUOT",
+       "soft": "Choạng lái khi vượt",
+       "dq": true,
+       "key": "so",
+       "s": "Choạng lái khi vượt"
+      },
+      {
+       "btn": "LC01",
+       "label": "Xe bị rung giật mạnh",
+       "clip": "dtv2/LC01",
+       "soft": "Rung giật",
+       "sym": "rg",
+       "pts": 5,
+       "key": "rg",
+       "s": "Rung giật"
+      },
+      {
+       "btn": "LC02",
+       "label": "Xe bị chết máy",
+       "clip": "dtv2/LC02",
+       "soft": "Chết máy",
+       "sym": "cm",
+       "pts": 5,
+       "key": "cm",
+       "s": "Chết máy"
+      },
+      {
+       "btn": "LC03",
+       "label": "Quá vòng tua động cơ",
+       "clip": "dtv2/LC03",
+       "soft": "Vòng tua >4000",
+       "sym": "vt",
+       "pts": 5,
+       "key": "vt",
+       "s": "Vòng tua >4000"
+      },
+      {
+       "btn": "LC04",
+       "label": "Sử dụng số không phù hợp",
+       "clip": "dtv2/LC04",
+       "soft": "Số không phù hợp",
+       "sym": "ss",
+       "pts": 5,
+       "key": "ss",
+       "s": "Số không phù hợp"
+      },
+      {
+       "btn": "LC06",
+       "label": "Không thực hiện theo hiệu lệnh của sát hạch viên",
+       "clip": "dtv2/LC06",
+       "soft": "Không theo hiệu lệnh",
+       "sym": "hl",
+       "dq": true,
+       "key": "hl",
+       "s": "Không theo hiệu lệnh"
+      },
+      {
+       "btn": "LC05",
+       "label": "Xử lý tình huống không hợp lý gây tai nạn",
+       "clip": "dtv2/LC05",
+       "soft": "Gây tai nạn",
+       "sym": "tn",
+       "dq": true,
+       "key": "tn",
+       "s": "Gây tai nạn"
+      }
+     ]
+    },
+    "BAI03": {
+     "name": "Tăng tốc chuyển làn",
+     "short": "CHUYỂN LÀN",
+     "abbr": "3",
+     "desc": "Quan sát, xi nhan, chuyển 1 làn",
+     "announce": [
+      "dtv2/BAI03"
+     ],
+     "pick": 2,
+     "errors": [
+      {
+       "btn": "E_QUANSAT_ANTOAN",
+       "label": "Không quan sát an toàn",
+       "clip": "dtv2/E_QUANSAT_ANTOAN",
+       "soft": "Không quan sát",
+       "pts": 5,
+       "key": "so",
+       "s": "Không quan sát"
+      },
+      {
+       "btn": "E_TINHIEU_CHUYENLAN",
+       "label": "Không có tín hiệu trước khi chuyển làn",
+       "clip": "dtv2/E_TINHIEU_CHUYENLAN",
+       "soft": "Không xi nhan chuyển làn",
+       "pts": 10,
+       "key": "so",
+       "s": "Không xi nhan chuyển làn"
+      },
+      {
+       "btn": "E_CHUYEN2LAN",
+       "label": "Chuyển hai làn cùng một lúc",
+       "clip": "dtv2/E_CHUYEN2LAN",
+       "soft": "Chuyển 2 làn 1 lúc",
+       "pts": 10,
+       "key": "so",
+       "s": "Chuyển 2 làn 1 lúc"
+      },
+      {
+       "btn": "E_CHUYENLAN_CAM",
+       "label": "Chuyển làn tại nơi không cho phép",
+       "clip": "dtv2/E_CHUYENLAN_CAM",
+       "soft": "Chuyển làn nơi cấm",
+       "pts": 10,
+       "key": "so",
+       "s": "Chuyển làn nơi cấm"
+      },
+      {
+       "btn": "LC01",
+       "label": "Xe bị rung giật mạnh",
+       "clip": "dtv2/LC01",
+       "soft": "Rung giật",
+       "sym": "rg",
+       "pts": 5,
+       "key": "rg",
+       "s": "Rung giật"
+      },
+      {
+       "btn": "LC02",
+       "label": "Xe bị chết máy",
+       "clip": "dtv2/LC02",
+       "soft": "Chết máy",
+       "sym": "cm",
+       "pts": 5,
+       "key": "cm",
+       "s": "Chết máy"
+      },
+      {
+       "btn": "LC03",
+       "label": "Quá vòng tua động cơ",
+       "clip": "dtv2/LC03",
+       "soft": "Vòng tua >4000",
+       "sym": "vt",
+       "pts": 5,
+       "key": "vt",
+       "s": "Vòng tua >4000"
+      },
+      {
+       "btn": "LC04",
+       "label": "Sử dụng số không phù hợp",
+       "clip": "dtv2/LC04",
+       "soft": "Số không phù hợp",
+       "sym": "ss",
+       "pts": 5,
+       "key": "ss",
+       "s": "Số không phù hợp"
+      },
+      {
+       "btn": "LC06",
+       "label": "Không thực hiện theo hiệu lệnh của sát hạch viên",
+       "clip": "dtv2/LC06",
+       "soft": "Không theo hiệu lệnh",
+       "sym": "hl",
+       "dq": true,
+       "key": "hl",
+       "s": "Không theo hiệu lệnh"
+      },
+      {
+       "btn": "LC05",
+       "label": "Xử lý tình huống không hợp lý gây tai nạn",
+       "clip": "dtv2/LC05",
+       "soft": "Gây tai nạn",
+       "sym": "tn",
+       "dq": true,
+       "key": "tn",
+       "s": "Gây tai nạn"
+      },
+      {
+       "btn": "LC07",
+       "label": "Xe bị choạng lái",
+       "clip": "dtv2/LC07",
+       "soft": "Choạng lái",
+       "sym": "cl",
+       "dq": true,
+       "key": "cl",
+       "s": "Choạng lái"
+      }
+     ]
+    },
+    "BAI04": {
+     "name": "Chuyển hướng rẽ trái",
+     "short": "RẼ TRÁI",
+     "abbr": "4",
+     "desc": "Giảm tốc, chuyển dần làn, xi nhan trái, nhường",
+     "announce": [
+      "dtv2/BAI04"
+     ],
+     "pick": 3,
+     "errors": [
+      {
+       "btn": "E_GIAMTOC",
+       "label": "Không giảm tốc độ",
+       "clip": "dtv2/E_GIAMTOC",
+       "soft": "Không giảm tốc",
+       "pts": 5,
+       "key": "so",
+       "s": "Không giảm tốc"
+      },
+      {
+       "btn": "E_CHUYENDANLAN",
+       "label": "Không thực hiện chuyển dần làn đường sang hướng cần chuyển",
+       "clip": "dtv2/E_CHUYENDANLAN",
+       "soft": "Không chuyển dần làn",
+       "pts": 10,
+       "key": "so",
+       "s": "Không chuyển dần làn"
+      },
+      {
+       "btn": "E_XN_KHONG_BAT",
+       "label": "Không bật xi nhan",
+       "clip": "dtv2/E_XN_KHONG_BAT",
+       "soft": "Không bật xi nhan",
+       "pts": 10,
+       "key": "so",
+       "s": "Không bật xi nhan"
+      },
+      {
+       "btn": "E_XN_KHONG_TAT",
+       "label": "Không tắt xi nhan",
+       "clip": "dtv2/E_XN_KHONG_TAT",
+       "soft": "Không tắt xi nhan",
+       "pts": 10,
+       "key": "so",
+       "s": "Không tắt xi nhan"
+      },
+      {
+       "btn": "E_CHUYENHUONG_DOTNGOT",
+       "label": "Chuyển hướng đột ngột",
+       "clip": "dtv2/E_CHUYENHUONG_DOTNGOT",
+       "soft": "Chuyển hướng đột ngột",
+       "pts": 10,
+       "key": "so",
+       "s": "Chuyển hướng đột ngột"
+      },
+      {
+       "btn": "E_QUANSAT_GUONG",
+       "label": "Không quan sát gương chiếu hậu",
+       "clip": "dtv2/E_QUANSAT_GUONG",
+       "soft": "Không quan sát gương",
+       "pts": 10,
+       "key": "so",
+       "s": "Không quan sát gương"
+      },
+      {
+       "btn": "E_NHUONG",
+       "label": "Không nhường đường",
+       "clip": "dtv2/E_NHUONG",
+       "soft": "Không nhường đường",
+       "pts": 10,
+       "key": "so",
+       "s": "Không nhường đường"
+      },
+      {
+       "btn": "E_LANLAN_NGUOCCHIEU",
+       "label": "Chuyển hướng xe lấn sang làn xe ngược chiều",
+       "clip": "dtv2/E_LANLAN_NGUOCCHIEU",
+       "soft": "Lấn làn ngược chiều",
+       "pts": 10,
+       "key": "so",
+       "s": "Lấn làn ngược chiều"
+      },
+      {
+       "btn": "E_KHOANGCACH",
+       "label": "Không giữ khoảng cách an toàn",
+       "clip": "dtv2/E_KHOANGCACH",
+       "soft": "Không giữ khoảng cách",
+       "pts": 10,
+       "key": "so",
+       "s": "Không giữ khoảng cách"
+      },
+      {
+       "btn": "E_TRALAI",
+       "label": "Không đưa xe về đúng làn quy định",
+       "clip": "dtv2/E_TRALAI",
+       "soft": "Không trả làn",
+       "pts": 10,
+       "key": "so",
+       "s": "Không trả làn"
+      },
+      {
+       "btn": "LC01",
+       "label": "Xe bị rung giật mạnh",
+       "clip": "dtv2/LC01",
+       "soft": "Rung giật",
+       "sym": "rg",
+       "pts": 5,
+       "key": "rg",
+       "s": "Rung giật"
+      },
+      {
+       "btn": "LC02",
+       "label": "Xe bị chết máy",
+       "clip": "dtv2/LC02",
+       "soft": "Chết máy",
+       "sym": "cm",
+       "pts": 5,
+       "key": "cm",
+       "s": "Chết máy"
+      },
+      {
+       "btn": "LC04",
+       "label": "Sử dụng số không phù hợp",
+       "clip": "dtv2/LC04",
+       "soft": "Số không phù hợp",
+       "sym": "ss",
+       "pts": 5,
+       "key": "ss",
+       "s": "Số không phù hợp"
+      },
+      {
+       "btn": "LC05",
+       "label": "Xử lý tình huống không hợp lý gây tai nạn",
+       "clip": "dtv2/LC05",
+       "soft": "Gây tai nạn",
+       "sym": "tn",
+       "dq": true,
+       "key": "tn",
+       "s": "Gây tai nạn"
+      },
+      {
+       "btn": "LC06",
+       "label": "Không thực hiện theo hiệu lệnh của sát hạch viên",
+       "clip": "dtv2/LC06",
+       "soft": "Không theo hiệu lệnh",
+       "sym": "hl",
+       "dq": true,
+       "key": "hl",
+       "s": "Không theo hiệu lệnh"
+      }
+     ]
+    },
+    "BAI05": {
+     "name": "Chuyển hướng rẽ phải",
+     "short": "RẼ PHẢI",
+     "abbr": "5",
+     "desc": "Giảm tốc, chuyển dần làn, xi nhan phải, nhường",
+     "announce": [
+      "dtv2/BAI05"
+     ],
+     "pick": 4,
+     "errors": [
+      {
+       "btn": "E_GIAMTOC",
+       "label": "Không giảm tốc độ",
+       "clip": "dtv2/E_GIAMTOC",
+       "soft": "Không giảm tốc",
+       "pts": 5,
+       "key": "so",
+       "s": "Không giảm tốc"
+      },
+      {
+       "btn": "E_CHUYENDANLAN",
+       "label": "Không thực hiện chuyển dần làn đường sang hướng cần chuyển",
+       "clip": "dtv2/E_CHUYENDANLAN",
+       "soft": "Không chuyển dần làn",
+       "pts": 10,
+       "key": "so",
+       "s": "Không chuyển dần làn"
+      },
+      {
+       "btn": "E_XN_KHONG_BAT",
+       "label": "Không bật xi nhan",
+       "clip": "dtv2/E_XN_KHONG_BAT",
+       "soft": "Không bật xi nhan",
+       "pts": 10,
+       "key": "so",
+       "s": "Không bật xi nhan"
+      },
+      {
+       "btn": "E_XN_KHONG_TAT",
+       "label": "Không tắt xi nhan",
+       "clip": "dtv2/E_XN_KHONG_TAT",
+       "soft": "Không tắt xi nhan",
+       "pts": 10,
+       "key": "so",
+       "s": "Không tắt xi nhan"
+      },
+      {
+       "btn": "E_CHUYENHUONG_DOTNGOT",
+       "label": "Chuyển hướng đột ngột",
+       "clip": "dtv2/E_CHUYENHUONG_DOTNGOT",
+       "soft": "Chuyển hướng đột ngột",
+       "pts": 10,
+       "key": "so",
+       "s": "Chuyển hướng đột ngột"
+      },
+      {
+       "btn": "E_QUANSAT_GUONG",
+       "label": "Không quan sát gương chiếu hậu",
+       "clip": "dtv2/E_QUANSAT_GUONG",
+       "soft": "Không quan sát gương",
+       "pts": 10,
+       "key": "so",
+       "s": "Không quan sát gương"
+      },
+      {
+       "btn": "E_NHUONG",
+       "label": "Không nhường đường",
+       "clip": "dtv2/E_NHUONG",
+       "soft": "Không nhường đường",
+       "pts": 10,
+       "key": "so",
+       "s": "Không nhường đường"
+      },
+      {
+       "btn": "E_LANLAN_NGUOCCHIEU",
+       "label": "Chuyển hướng xe lấn sang làn xe ngược chiều",
+       "clip": "dtv2/E_LANLAN_NGUOCCHIEU",
+       "soft": "Lấn làn ngược chiều",
+       "pts": 10,
+       "key": "so",
+       "s": "Lấn làn ngược chiều"
+      },
+      {
+       "btn": "E_KHOANGCACH",
+       "label": "Không giữ khoảng cách an toàn",
+       "clip": "dtv2/E_KHOANGCACH",
+       "soft": "Không giữ khoảng cách",
+       "pts": 10,
+       "key": "so",
+       "s": "Không giữ khoảng cách"
+      },
+      {
+       "btn": "E_TRALAI",
+       "label": "Không đưa xe về đúng làn quy định",
+       "clip": "dtv2/E_TRALAI",
+       "soft": "Không trả làn",
+       "pts": 10,
+       "key": "so",
+       "s": "Không trả làn"
+      },
+      {
+       "btn": "LC01",
+       "label": "Xe bị rung giật mạnh",
+       "clip": "dtv2/LC01",
+       "soft": "Rung giật",
+       "sym": "rg",
+       "pts": 5,
+       "key": "rg",
+       "s": "Rung giật"
+      },
+      {
+       "btn": "LC02",
+       "label": "Xe bị chết máy",
+       "clip": "dtv2/LC02",
+       "soft": "Chết máy",
+       "sym": "cm",
+       "pts": 5,
+       "key": "cm",
+       "s": "Chết máy"
+      },
+      {
+       "btn": "LC03",
+       "label": "Quá vòng tua động cơ",
+       "clip": "dtv2/LC03",
+       "soft": "Vòng tua >4000",
+       "sym": "vt",
+       "pts": 5,
+       "key": "vt",
+       "s": "Vòng tua >4000"
+      },
+      {
+       "btn": "LC04",
+       "label": "Sử dụng số không phù hợp",
+       "clip": "dtv2/LC04",
+       "soft": "Số không phù hợp",
+       "sym": "ss",
+       "pts": 5,
+       "key": "ss",
+       "s": "Số không phù hợp"
+      },
+      {
+       "btn": "LC05",
+       "label": "Xử lý tình huống không hợp lý gây tai nạn",
+       "clip": "dtv2/LC05",
+       "soft": "Gây tai nạn",
+       "sym": "tn",
+       "dq": true,
+       "key": "tn",
+       "s": "Gây tai nạn"
+      },
+      {
+       "btn": "LC06",
+       "label": "Không thực hiện theo hiệu lệnh của sát hạch viên",
+       "clip": "dtv2/LC06",
+       "soft": "Không theo hiệu lệnh",
+       "sym": "hl",
+       "dq": true,
+       "key": "hl",
+       "s": "Không theo hiệu lệnh"
+      }
+     ]
+    },
+    "BAI06": {
+     "name": "Chuyển hướng quay đầu",
+     "short": "QUAY ĐẦU",
+     "abbr": "6",
+     "desc": "Xi nhan, quan sát các hướng, nhường đường",
+     "announce": [
+      "dtv2/BAI06"
+     ],
+     "pick": 5,
+     "errors": [
+      {
+       "btn": "E_GIAMTOC",
+       "label": "Không giảm tốc độ",
+       "clip": "dtv2/E_GIAMTOC",
+       "soft": "Không giảm tốc",
+       "pts": 5,
+       "key": "so",
+       "s": "Không giảm tốc"
+      },
+      {
+       "btn": "E_XN_KHONG_BAT",
+       "label": "Không bật xi nhan",
+       "clip": "dtv2/E_XN_KHONG_BAT",
+       "soft": "Không bật xi nhan",
+       "pts": 10,
+       "key": "so",
+       "s": "Không bật xi nhan"
+      },
+      {
+       "btn": "E_XN_KHONG_TAT",
+       "label": "Không tắt xi nhan",
+       "clip": "dtv2/E_XN_KHONG_TAT",
+       "soft": "Không tắt xi nhan",
+       "pts": 10,
+       "key": "so",
+       "s": "Không tắt xi nhan"
+      },
+      {
+       "btn": "E_QUANSAT_QUAYDAU",
+       "label": "Không quan sát khi quay đầu",
+       "clip": "dtv2/E_QUANSAT_QUAYDAU",
+       "soft": "Không QS khi quay đầu",
+       "pts": 10,
+       "key": "so",
+       "s": "Không QS khi quay đầu"
+      },
+      {
+       "btn": "E_NHUONG",
+       "label": "Không nhường đường",
+       "clip": "dtv2/E_NHUONG",
+       "soft": "Không nhường đường",
+       "pts": 10,
+       "key": "so",
+       "s": "Không nhường đường"
+      },
+      {
+       "btn": "E_KHOANGCACH",
+       "label": "Không giữ khoảng cách an toàn",
+       "clip": "dtv2/E_KHOANGCACH",
+       "soft": "Không giữ khoảng cách",
+       "pts": 10,
+       "key": "so",
+       "s": "Không giữ khoảng cách"
+      },
+      {
+       "btn": "E_TROI_NGAI",
+       "label": "Gây trở ngại cho người và phương tiện",
+       "clip": "dtv2/E_TROI_NGAI",
+       "soft": "Gây trở ngại",
+       "pts": 10,
+       "key": "so",
+       "s": "Gây trở ngại"
+      },
+      {
+       "btn": "E_TRALAI",
+       "label": "Không đưa xe về đúng làn quy định",
+       "clip": "dtv2/E_TRALAI",
+       "soft": "Không trả làn",
+       "pts": 10,
+       "key": "so",
+       "s": "Không trả làn"
+      },
+      {
+       "btn": "LC01",
+       "label": "Xe bị rung giật mạnh",
+       "clip": "dtv2/LC01",
+       "soft": "Rung giật",
+       "sym": "rg",
+       "pts": 5,
+       "key": "rg",
+       "s": "Rung giật"
+      },
+      {
+       "btn": "LC02",
+       "label": "Xe bị chết máy",
+       "clip": "dtv2/LC02",
+       "soft": "Chết máy",
+       "sym": "cm",
+       "pts": 5,
+       "key": "cm",
+       "s": "Chết máy"
+      },
+      {
+       "btn": "LC03",
+       "label": "Quá vòng tua động cơ",
+       "clip": "dtv2/LC03",
+       "soft": "Vòng tua >4000",
+       "sym": "vt",
+       "pts": 5,
+       "key": "vt",
+       "s": "Vòng tua >4000"
+      },
+      {
+       "btn": "LC04",
+       "label": "Sử dụng số không phù hợp",
+       "clip": "dtv2/LC04",
+       "soft": "Số không phù hợp",
+       "sym": "ss",
+       "pts": 5,
+       "key": "ss",
+       "s": "Số không phù hợp"
+      },
+      {
+       "btn": "LC05",
+       "label": "Xử lý tình huống không hợp lý gây tai nạn",
+       "clip": "dtv2/LC05",
+       "soft": "Gây tai nạn",
+       "sym": "tn",
+       "dq": true,
+       "key": "tn",
+       "s": "Gây tai nạn"
+      },
+      {
+       "btn": "LC06",
+       "label": "Không thực hiện theo hiệu lệnh của sát hạch viên",
+       "clip": "dtv2/LC06",
+       "soft": "Không theo hiệu lệnh",
+       "sym": "hl",
+       "dq": true,
+       "key": "hl",
+       "s": "Không theo hiệu lệnh"
+      }
+     ]
+    },
+    "BAI07": {
+     "name": "Tránh xe đi ngược chiều",
+     "short": "TRÁNH XE",
+     "abbr": "7",
+     "desc": "Quan sát, giảm tốc, chuyển chân ga sang phanh",
+     "announce": [
+      "dtv2/BAI07"
+     ],
+     "pick": 6,
+     "errors": [
+      {
+       "btn": "E_QUANSAT_TRANHXE",
+       "label": "Không quan sát",
+       "clip": "dtv2/E_QUANSAT_TRANHXE",
+       "soft": "Không quan sát",
+       "pts": 5,
+       "key": "so",
+       "s": "Không quan sát"
+      },
+      {
+       "btn": "E_GIAMTOC_GA_PHANH",
+       "label": "Không giảm tốc độ hoặc không có thao tác chuyển từ chân ga sang chân phanh",
+       "clip": "dtv2/E_GIAMTOC_GA_PHANH",
+       "soft": "Không giảm tốc / chuyển phanh",
+       "pts": 5,
+       "key": "so",
+       "s": "Không giảm tốc / chuyển phanh"
+      },
+      {
+       "btn": "LC04",
+       "label": "Sử dụng số không phù hợp",
+       "clip": "dtv2/LC04",
+       "soft": "Số không phù hợp",
+       "sym": "ss",
+       "pts": 5,
+       "key": "ss",
+       "s": "Số không phù hợp"
+      },
+      {
+       "btn": "LC02",
+       "label": "Xe bị chết máy",
+       "clip": "dtv2/LC02",
+       "soft": "Chết máy",
+       "sym": "cm",
+       "pts": 5,
+       "key": "cm",
+       "s": "Chết máy"
+      },
+      {
+       "btn": "LC03",
+       "label": "Quá vòng tua động cơ",
+       "clip": "dtv2/LC03",
+       "soft": "Vòng tua >4000",
+       "sym": "vt",
+       "pts": 5,
+       "key": "vt",
+       "s": "Vòng tua >4000"
+      },
+      {
+       "btn": "LC05",
+       "label": "Xử lý tình huống không hợp lý gây tai nạn",
+       "clip": "dtv2/LC05",
+       "soft": "Gây tai nạn",
+       "sym": "tn",
+       "dq": true,
+       "key": "tn",
+       "s": "Gây tai nạn"
+      },
+      {
+       "btn": "LC06",
+       "label": "Không thực hiện theo hiệu lệnh của sát hạch viên",
+       "clip": "dtv2/LC06",
+       "soft": "Không theo hiệu lệnh",
+       "sym": "hl",
+       "dq": true,
+       "key": "hl",
+       "s": "Không theo hiệu lệnh"
+      }
+     ]
+    },
+    "BAI08": {
+     "name": "Nhường đường cho người đi bộ",
+     "short": "NGƯỜI ĐI BỘ",
+     "abbr": "8",
+     "desc": "Nhường người đi bộ / xe lăn, không bấm còi",
+     "announce": [
+      "dtv2/BAI08"
+     ],
+     "pick": 7,
+     "errors": [
+      {
+       "btn": "E_NHUONG",
+       "label": "Không nhường đường",
+       "clip": "dtv2/E_NHUONG",
+       "soft": "Không nhường đường",
+       "pts": 10,
+       "key": "so",
+       "s": "Không nhường đường"
+      },
+      {
+       "btn": "LC04",
+       "label": "Sử dụng số không phù hợp",
+       "clip": "dtv2/LC04",
+       "soft": "Số không phù hợp",
+       "sym": "ss",
+       "pts": 5,
+       "key": "ss",
+       "s": "Số không phù hợp"
+      },
+      {
+       "btn": "LC02",
+       "label": "Xe bị chết máy",
+       "clip": "dtv2/LC02",
+       "soft": "Chết máy",
+       "sym": "cm",
+       "pts": 5,
+       "key": "cm",
+       "s": "Chết máy"
+      },
+      {
+       "btn": "LC03",
+       "label": "Quá vòng tua động cơ",
+       "clip": "dtv2/LC03",
+       "soft": "Vòng tua >4000",
+       "sym": "vt",
+       "pts": 5,
+       "key": "vt",
+       "s": "Vòng tua >4000"
+      },
+      {
+       "btn": "LC05",
+       "label": "Xử lý tình huống không hợp lý gây tai nạn",
+       "clip": "dtv2/LC05",
+       "soft": "Gây tai nạn",
+       "sym": "tn",
+       "dq": true,
+       "key": "tn",
+       "s": "Gây tai nạn"
+      },
+      {
+       "btn": "LC06",
+       "label": "Không thực hiện theo hiệu lệnh của sát hạch viên",
+       "clip": "dtv2/LC06",
+       "soft": "Không theo hiệu lệnh",
+       "sym": "hl",
+       "dq": true,
+       "key": "hl",
+       "s": "Không theo hiệu lệnh"
+      }
+     ]
+    },
+    "BAI09": {
+     "name": "Dừng xe khi gặp tình huống nguy hiểm",
+     "short": "DỪNG NG.HIỂM",
+     "abbr": "9",
+     "desc": "Xi nhan phải, sát lề, phanh đỗ, cảnh báo 20 m",
+     "announce": [
+      "dtv2/BAI09"
+     ],
+     "pick": 8,
+     "errors": [
+      {
+       "btn": "E_XN_KHONG_BAT",
+       "label": "Không bật xi nhan",
+       "clip": "dtv2/E_XN_KHONG_BAT",
+       "soft": "Không bật xi nhan",
+       "pts": 5,
+       "key": "so",
+       "s": "Không bật xi nhan"
+      },
+      {
+       "btn": "E_XN_KHONG_TAT",
+       "label": "Không tắt xi nhan",
+       "clip": "dtv2/E_XN_KHONG_TAT",
+       "soft": "Không tắt xi nhan",
+       "pts": 5,
+       "key": "so",
+       "s": "Không tắt xi nhan"
+      },
+      {
+       "btn": "E_DUNG_KHONGGIAMSO",
+       "label": "Không giảm hết số",
+       "clip": "dtv2/E_DUNG_KHONGGIAMSO",
+       "soft": "Không về số",
+       "pts": 5,
+       "key": "so",
+       "s": "Không về số"
+      },
+      {
+       "btn": "E_PHANH_RUNGGIAT",
+       "label": "Thao tác phanh dừng xe bị rung giật mạnh",
+       "clip": "dtv2/E_PHANH_RUNGGIAT",
+       "soft": "Phanh rung giật",
+       "pts": 5,
+       "key": "so",
+       "s": "Phanh rung giật"
+      },
+      {
+       "btn": "E_DUNG_KHONGPHANHDO",
+       "label": "Không kéo phanh tay",
+       "clip": "dtv2/E_DUNG_KHONGPHANHDO",
+       "soft": "Không kéo phanh tay",
+       "pts": 5,
+       "key": "so",
+       "s": "Không kéo phanh tay"
+      },
+      {
+       "btn": "E_KHONGDUNGXE",
+       "label": "Không dừng xe",
+       "clip": "dtv2/E_KHONGDUNGXE",
+       "soft": "Không dừng xe",
+       "dq": true,
+       "key": "so",
+       "s": "Không dừng xe"
+      },
+      {
+       "btn": "E_KHONGDATCANHBAO",
+       "label": "Không đặt cảnh báo phía sau xe",
+       "clip": "dtv2/E_KHONGDATCANHBAO",
+       "soft": "Không đặt cảnh báo",
+       "dq": true,
+       "key": "so",
+       "s": "Không đặt cảnh báo"
+      },
+      {
+       "btn": "LC07",
+       "label": "Xe bị choạng lái",
+       "clip": "dtv2/LC07",
+       "soft": "Choạng lái",
+       "sym": "cl",
+       "pts": 5,
+       "key": "cl",
+       "s": "Choạng lái"
+      },
+      {
+       "btn": "LC05",
+       "label": "Xử lý tình huống không hợp lý gây tai nạn",
+       "clip": "dtv2/LC05",
+       "soft": "Gây tai nạn",
+       "sym": "tn",
+       "dq": true,
+       "key": "tn",
+       "s": "Gây tai nạn"
+      },
+      {
+       "btn": "LC06",
+       "label": "Không thực hiện theo hiệu lệnh của sát hạch viên",
+       "clip": "dtv2/LC06",
+       "soft": "Không theo hiệu lệnh",
+       "sym": "hl",
+       "dq": true,
+       "key": "hl",
+       "s": "Không theo hiệu lệnh"
+      }
+     ]
+    },
+    "BAI10": {
+     "name": "Xử lý tình huống từ đường nhánh ra đường chính",
+     "short": "ĐƯỜNG NHÁNH",
+     "abbr": "10",
+     "desc": "Quan sát, xi nhan, giảm tốc, nhường xe ưu tiên",
+     "announce": [
+      "dtv2/BAI10"
+     ],
+     "pick": 9,
+     "errors": [
+      {
+       "btn": "E_QUANSAT_ANTOAN",
+       "label": "Không quan sát an toàn",
+       "clip": "dtv2/E_QUANSAT_ANTOAN",
+       "soft": "Không quan sát",
+       "pts": 10,
+       "key": "so",
+       "s": "Không quan sát"
+      },
+      {
+       "btn": "E_XN_KHONG_BAT",
+       "label": "Không bật xi nhan",
+       "clip": "dtv2/E_XN_KHONG_BAT",
+       "soft": "Không bật xi nhan",
+       "pts": 10,
+       "key": "so",
+       "s": "Không bật xi nhan"
+      },
+      {
+       "btn": "E_XN_KHONG_TAT",
+       "label": "Không tắt xi nhan",
+       "clip": "dtv2/E_XN_KHONG_TAT",
+       "soft": "Không tắt xi nhan",
+       "pts": 10,
+       "key": "so",
+       "s": "Không tắt xi nhan"
+      },
+      {
+       "btn": "E_GIAMTOC",
+       "label": "Không giảm tốc độ",
+       "clip": "dtv2/E_GIAMTOC",
+       "soft": "Không giảm tốc",
+       "pts": 10,
+       "key": "so",
+       "s": "Không giảm tốc"
+      },
+      {
+       "btn": "E_NHUONG",
+       "label": "Không nhường đường",
+       "clip": "dtv2/E_NHUONG",
+       "soft": "Không nhường đường",
+       "pts": 10,
+       "key": "so",
+       "s": "Không nhường đường"
+      },
+      {
+       "btn": "LC01",
+       "label": "Xe bị rung giật mạnh",
+       "clip": "dtv2/LC01",
+       "soft": "Rung giật",
+       "sym": "rg",
+       "pts": 5,
+       "key": "rg",
+       "s": "Rung giật"
+      },
+      {
+       "btn": "LC04",
+       "label": "Sử dụng số không phù hợp",
+       "clip": "dtv2/LC04",
+       "soft": "Số không phù hợp",
+       "sym": "ss",
+       "pts": 5,
+       "key": "ss",
+       "s": "Số không phù hợp"
+      },
+      {
+       "btn": "LC05",
+       "label": "Xử lý tình huống không hợp lý gây tai nạn",
+       "clip": "dtv2/LC05",
+       "soft": "Gây tai nạn",
+       "sym": "tn",
+       "dq": true,
+       "key": "tn",
+       "s": "Gây tai nạn"
+      },
+      {
+       "btn": "LC06",
+       "label": "Không thực hiện theo hiệu lệnh của sát hạch viên",
+       "clip": "dtv2/LC06",
+       "soft": "Không theo hiệu lệnh",
+       "sym": "hl",
+       "dq": true,
+       "key": "hl",
+       "s": "Không theo hiệu lệnh"
+      }
+     ]
+    },
+    "BAI11": {
+     "name": "Chấp hành tín hiệu đèn giao thông",
+     "short": "ĐÈN TÍN HIỆU",
+     "abbr": "11",
+     "desc": "Dừng đúng vạch, xi nhan khi rẽ",
+     "announce": [
+      "dtv2/BAI11"
+     ],
+     "pick": 10,
+     "errors": [
+      {
+       "btn": "E_DUNG_QUAVACH",
+       "label": "Dừng xe quá vạch dừng quy định",
+       "clip": "dtv2/E_DUNG_QUAVACH",
+       "soft": "Dừng quá vạch",
+       "pts": 10,
+       "key": "so",
+       "s": "Dừng quá vạch"
+      },
+      {
+       "btn": "E_XN_KHONG_BAT",
+       "label": "Không bật xi nhan",
+       "clip": "dtv2/E_XN_KHONG_BAT",
+       "soft": "Không bật xi nhan",
+       "pts": 10,
+       "key": "so",
+       "s": "Không bật xi nhan"
+      },
+      {
+       "btn": "E_XN_KHONG_TAT",
+       "label": "Không tắt xi nhan",
+       "clip": "dtv2/E_XN_KHONG_TAT",
+       "soft": "Không tắt xi nhan",
+       "pts": 10,
+       "key": "so",
+       "s": "Không tắt xi nhan"
+      },
+      {
+       "btn": "E_VUOTDENDO",
+       "label": "Vượt đèn đỏ",
+       "clip": "dtv2/E_VUOTDENDO",
+       "soft": "Vượt đèn đỏ",
+       "dq": true,
+       "key": "so",
+       "s": "Vượt đèn đỏ"
+      },
+      {
+       "btn": "LC02",
+       "label": "Xe bị chết máy",
+       "clip": "dtv2/LC02",
+       "soft": "Chết máy",
+       "sym": "cm",
+       "pts": 5,
+       "key": "cm",
+       "s": "Chết máy"
+      },
+      {
+       "btn": "LC03",
+       "label": "Quá vòng tua động cơ",
+       "clip": "dtv2/LC03",
+       "soft": "Vòng tua >4000",
+       "sym": "vt",
+       "pts": 5,
+       "key": "vt",
+       "s": "Vòng tua >4000"
+      },
+      {
+       "btn": "LC04",
+       "label": "Sử dụng số không phù hợp",
+       "clip": "dtv2/LC04",
+       "soft": "Số không phù hợp",
+       "sym": "ss",
+       "pts": 5,
+       "key": "ss",
+       "s": "Số không phù hợp"
+      },
+      {
+       "btn": "LC05",
+       "label": "Xử lý tình huống không hợp lý gây tai nạn",
+       "clip": "dtv2/LC05",
+       "soft": "Gây tai nạn",
+       "sym": "tn",
+       "dq": true,
+       "key": "tn",
+       "s": "Gây tai nạn"
+      },
+      {
+       "btn": "LC06",
+       "label": "Không thực hiện theo hiệu lệnh của sát hạch viên",
+       "clip": "dtv2/LC06",
+       "soft": "Không theo hiệu lệnh",
+       "sym": "hl",
+       "dq": true,
+       "key": "hl",
+       "s": "Không theo hiệu lệnh"
+      }
+     ]
+    },
+    "BAI12": {
+     "name": "Mở cửa xe và kết thúc",
+     "short": "KẾT THÚC",
+     "abbr": "12",
+     "desc": "Giảm số, xi nhan phải, cách lề ≤0,25 m, phanh",
+     "announce": [
+      "dtv2/BAI12"
+     ],
+     "pick": 11,
+     "errors": [
+      {
+       "btn": "E_GIAMSO_GIAMTOC",
+       "label": "Không giảm số giảm tốc độ",
+       "clip": "dtv2/E_GIAMSO_GIAMTOC",
+       "soft": "Không giảm số, tốc",
+       "pts": 5,
+       "key": "so",
+       "s": "Không giảm số, tốc"
+      },
+      {
+       "btn": "E_DUNG_XALE",
+       "label": "Dừng xe cách lề quá quy định",
+       "clip": "dtv2/E_DUNG_XALE",
+       "soft": "Dừng xa lề >0,25 m",
+       "pts": 10,
+       "key": "so",
+       "s": "Dừng xa lề >0,25 m"
+      },
+      {
+       "btn": "E_XN_KHONG_BAT",
+       "label": "Không bật xi nhan",
+       "clip": "dtv2/E_XN_KHONG_BAT",
+       "soft": "Không bật xi nhan",
+       "pts": 10,
+       "key": "so",
+       "s": "Không bật xi nhan"
+      },
+      {
+       "btn": "E_XN_KHONG_TAT",
+       "label": "Không tắt xi nhan",
+       "clip": "dtv2/E_XN_KHONG_TAT",
+       "soft": "Không tắt xi nhan",
+       "pts": 10,
+       "key": "so",
+       "s": "Không tắt xi nhan"
+      },
+      {
+       "btn": "LC02",
+       "label": "Xe bị chết máy",
+       "clip": "dtv2/LC02",
+       "soft": "Chết máy",
+       "sym": "cm",
+       "pts": 5,
+       "key": "cm",
+       "s": "Chết máy"
+      },
+      {
+       "btn": "LC05",
+       "label": "Xử lý tình huống không hợp lý gây tai nạn",
+       "clip": "dtv2/LC05",
+       "soft": "Gây tai nạn",
+       "sym": "tn",
+       "dq": true,
+       "key": "tn",
+       "s": "Gây tai nạn"
+      },
+      {
+       "btn": "LC06",
+       "label": "Không thực hiện theo hiệu lệnh của sát hạch viên",
+       "clip": "dtv2/LC06",
+       "soft": "Không theo hiệu lệnh",
+       "sym": "hl",
+       "dq": true,
+       "key": "hl",
+       "s": "Không theo hiệu lệnh"
+      }
+     ]
+    }
+   },
+   "nav": "free",
+   "first": "BAI01",
+   "end": "BAI12",
+   "middle": [
+    "BAI02",
+    "BAI03",
+    "BAI04",
+    "BAI05",
+    "BAI06",
+    "BAI07",
+    "BAI08",
+    "BAI09",
+    "BAI10",
+    "BAI11"
+   ]
+  }
+ ]
+}
