@@ -1,7 +1,7 @@
 {
- "ban": "1.1.1",
+ "ban": "1.2.0",
  "chuongtrinh": "https://raw.githubusercontent.com/devqanh/firmware-sathach/main/firmware-da-ky.bin",
- "banDuLieu": 3,
+ "banDuLieu": 4,
  "tepLe": [
   {
    "duongdan": "/a/1/am_thanh_khancap.pcm",
@@ -94,11 +94,6 @@
    "bam": "f79b27578c90b9bac05cc3a7ae47b7f0fb1173304769d3ef81385cf6f361e665"
   },
   {
-   "duongdan": "/a/1/giam_so_sai.pcm",
-   "url": "https://raw.githubusercontent.com/devqanh/firmware-sathach/main/du-lieu/a/1/giam_so_sai.pcm",
-   "bam": "82be7bde8a46f63c4ddda37664427177d1ab59b1a5ced27b4417b6e27414e06d"
-  },
-  {
    "duongdan": "/a/1/ket_thuc.pcm",
    "url": "https://raw.githubusercontent.com/devqanh/firmware-sathach/main/du-lieu/a/1/ket_thuc.pcm",
    "bam": "a2151971157ac5a494b753174edd3b99bd7977a648c224ef61793a373b2c1cdb"
@@ -127,11 +122,6 @@
    "duongdan": "/a/1/khong_ghep_xe.pcm",
    "url": "https://raw.githubusercontent.com/devqanh/firmware-sathach/main/du-lieu/a/1/khong_ghep_xe.pcm",
    "bam": "2923838ff82817ec4d10183d234f0ee02872fad28132665c915d8c56f911c5fa"
-  },
-  {
-   "duongdan": "/a/1/khong_tat_th.pcm",
-   "url": "https://raw.githubusercontent.com/devqanh/firmware-sathach/main/du-lieu/a/1/khong_tat_th.pcm",
-   "bam": "cac6e5874e7a62cc06270d759b7f3ed50915f54ba599922d538bd3d2a7a54d43"
   },
   {
    "duongdan": "/a/1/khong_tat_xi_nhan.pcm",
@@ -294,11 +284,6 @@
    "bam": "3fc2a1e665c0b9278d951b8c3dfefb72c2d2d8e1925d74ef44a6573002e963ae"
   },
   {
-   "duongdan": "/a/1/th_tds_khong_dat_toc_do_quy_dinh.pcm",
-   "url": "https://raw.githubusercontent.com/devqanh/firmware-sathach/main/du-lieu/a/1/th_tds_khong_dat_toc_do_quy_dinh.pcm",
-   "bam": "8405571b45e474041242c9f81784267e5371ff27c2352c78a2066d2f5127c77c"
-  },
-  {
    "duongdan": "/a/1/th_tds_khong_giam_dung_so_quy_dinh.pcm",
    "url": "https://raw.githubusercontent.com/devqanh/firmware-sathach/main/du-lieu/a/1/th_tds_khong_giam_dung_so_quy_dinh.pcm",
    "bam": "9421b7eb7a5ca7c7883c773f9641ca073e57dd8b07f4f60267a936a32abeef4f"
@@ -307,11 +292,6 @@
    "duongdan": "/a/1/th_tds_khong_tang_dung_so_quy_dinh.pcm",
    "url": "https://raw.githubusercontent.com/devqanh/firmware-sathach/main/du-lieu/a/1/th_tds_khong_tang_dung_so_quy_dinh.pcm",
    "bam": "ce16c19981f3f7b35b755e244337fb9f96055795f4bf8e7f5b25b11c6f53c201"
-  },
-  {
-   "duongdan": "/a/1/th_tds_tang_so_sai.pcm",
-   "url": "https://raw.githubusercontent.com/devqanh/firmware-sathach/main/du-lieu/a/1/th_tds_tang_so_sai.pcm",
-   "bam": "714742daabdc94bf8c61b2c801a20b1fbafd2f28a68df36643bf664a26d775dc"
   },
   {
    "duongdan": "/a/1/th_tds_tang_so_tang_toc_do.pcm",
@@ -831,12 +811,12 @@
   {
    "duongdan": "/profiles.json",
    "url": "https://raw.githubusercontent.com/devqanh/firmware-sathach/main/du-lieu/profiles.json",
-   "bam": "a20dd341443e61f8b287f770149ddebcaa2fff8f229fc3acfd24fa8c588df70d"
+   "bam": "4861920b3110e275009fa034ab662b0a2432bc9145613b010610a1a814b312bf"
   },
   {
    "duongdan": "/ban-du-lieu.txt",
    "url": "https://raw.githubusercontent.com/devqanh/firmware-sathach/main/du-lieu/ban-du-lieu.txt",
-   "bam": "1121cfccd5913f0a63fec40a6ffd44ea64f9dc135c66634ba001d10bcf4302a2"
+   "bam": "7de1555df0c2700329e815b93b32c571c3ea54dc967b89e81ab73b9972b72d1d"
   }
  ]
 }

@@ -661,15 +661,6 @@
        "s": "Không bật xi nhan khi rẽ"
       },
       {
-       "btn": "xi_nhan",
-       "label": "Không tắt xi nhan",
-       "clip": "khong_tat_th",
-       "pts": 5,
-       "long": true,
-       "key": "so",
-       "s": "Không tắt xi nhan"
-      },
-      {
        "btn": "qua_gio",
        "label": "Quá 20 giây không qua ngã tư",
        "clip": "da_qua_20_giay",
@@ -889,6 +880,15 @@
        "pts": 5,
        "key": "so",
        "s": "Không đạt tốc độ"
+      },
+      {
+       "btn": "sai_so",
+       "label": "Không đúng cả số lẫn tốc độ",
+       "clip": "khong_thay_doi_so_dung_quy_dinh",
+       "pts": 5,
+       "gear": "MT",
+       "key": "so",
+       "s": "Sai cả số lẫn tốc độ"
       },
       {
        "btn": "qua_gio",
@@ -1142,27 +1142,11 @@
      "errors": [
       {
        "btn": "sai_so",
-       "label": "Không tăng đúng số quy định (100 m)",
+       "label": "Trong 100 m không tăng được số, tốc độ",
        "clip": "th_tds_khong_tang_dung_so_quy_dinh",
        "pts": 5,
        "key": "so",
-       "s": "Không tăng số"
-      },
-      {
-       "btn": "toc_do",
-       "label": "Không tăng đủ tốc độ (5 km/h)",
-       "clip": "th_tds_khong_dat_toc_do_quy_dinh",
-       "pts": 5,
-       "key": "so",
-       "s": "Không tăng tốc"
-      },
-      {
-       "btn": "loi_khac",
-       "label": "Tăng số sai",
-       "clip": "th_tds_tang_so_sai",
-       "pts": 5,
-       "key": "so",
-       "s": "Tăng số sai"
+       "s": "Không tăng số/tốc độ"
       }
      ]
     },
@@ -1178,27 +1162,11 @@
      "errors": [
       {
        "btn": "sai_so",
-       "label": "Không giảm đúng số quy định (100 m)",
+       "label": "Trong 100 m không giảm được số, tốc độ",
        "clip": "th_tds_khong_giam_dung_so_quy_dinh",
        "pts": 5,
        "key": "so",
-       "s": "Không giảm số"
-      },
-      {
-       "btn": "toc_do",
-       "label": "Không giảm đủ tốc độ (5 km/h)",
-       "clip": "th_tds_khong_dat_toc_do_quy_dinh",
-       "pts": 5,
-       "key": "so",
-       "s": "Không giảm tốc"
-      },
-      {
-       "btn": "loi_khac",
-       "label": "Giảm số sai",
-       "clip": "giam_so_sai",
-       "pts": 5,
-       "key": "so",
-       "s": "Giảm số sai"
+       "s": "Không giảm số/tốc độ"
       }
      ]
     },

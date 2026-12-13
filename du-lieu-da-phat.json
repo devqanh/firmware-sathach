@@ -1,5 +1,5 @@
 {
- "banDuLieu": 3,
+ "banDuLieu": 4,
  "tep": {
   "/a/1/am_thanh_khancap.pcm": "d414fb03eda2026ba2a79c169d01284280c08dd292082abdc4e6484aca9451e0",
   "/a/1/ban_bi_truat_quyen_thi.pcm": "aa746f7c7be963405ac96a48d96877a0aa8726e0307219849e715fa88d5751d2",
@@ -19,14 +19,12 @@
   "/a/1/ghep_xe_chua_dung_vi_tri.pcm": "577786368d3ace7dc255844f8a10a3c13b194e8b84f244c3c6705434fc5e5ed8",
   "/a/1/ghep_xe_doc_vao_noi_do.pcm": "ed116c647c8cdb5f6e5b964d23b5a82b16f239b955be211817cb1e01767ba54c",
   "/a/1/ghep_xe_ngang_vao_noi_do.pcm": "f79b27578c90b9bac05cc3a7ae47b7f0fb1173304769d3ef81385cf6f361e665",
-  "/a/1/giam_so_sai.pcm": "82be7bde8a46f63c4ddda37664427177d1ab59b1a5ced27b4417b6e27414e06d",
   "/a/1/ket_thuc.pcm": "a2151971157ac5a494b753174edd3b99bd7977a648c224ef61793a373b2c1cdb",
   "/a/1/khong_bat_th.pcm": "e453b92f0d3b2fcc9ce13b7f5cdca52e90b2c47b823b5a99c2e9b24d551159fb",
   "/a/1/khong_dat_toc_do_dung_quy_dinh.pcm": "b839b4ed092a3231c3dd240bdbfc6bf850aa2cf9d0108fb09aedc24b65166f85",
   "/a/1/khong_di_qua_vet_banh_xe.pcm": "68c99d4907b9117add93339bd310fb87b6c4b5f43d663bdd627047246597f19a",
   "/a/1/khong_dung_xe.pcm": "b7c130b77e4bb968bbd3cfefca34b407fea3871ab8b9360642fe2215575f012e",
   "/a/1/khong_ghep_xe.pcm": "2923838ff82817ec4d10183d234f0ee02872fad28132665c915d8c56f911c5fa",
-  "/a/1/khong_tat_th.pcm": "cac6e5874e7a62cc06270d759b7f3ed50915f54ba599922d538bd3d2a7a54d43",
   "/a/1/khong_tat_xi_nhan.pcm": "cac6e5874e7a62cc06270d759b7f3ed50915f54ba599922d538bd3d2a7a54d43",
   "/a/1/khong_that_day_an_toan.pcm": "d45d697407a6853a3233050612ee43d80f7690b2397cc5e5c8744cf378fd751a",
   "/a/1/khong_thay_doi_so_dung_quy_dinh.pcm": "9c0f7d557b8d4332d53195c3870fd915515f2fc8395d1765be2ac25e332271af",
@@ -59,10 +57,8 @@
   "/a/1/th_kt_khong_ve_duoc_so_0.pcm": "37496e2d5bf34914de5c72e9fbf19ef63a992bbe7463c335a65402563a17aa21",
   "/a/1/th_kt_khong_ve_duoc_so_p.pcm": "80d4da388c3f5cf6f1db0072ef05d9d135c672230765ab79ca4df609b821e1a5",
   "/a/1/th_tds_giamso_giamtocdo.pcm": "3fc2a1e665c0b9278d951b8c3dfefb72c2d2d8e1925d74ef44a6573002e963ae",
-  "/a/1/th_tds_khong_dat_toc_do_quy_dinh.pcm": "8405571b45e474041242c9f81784267e5371ff27c2352c78a2066d2f5127c77c",
   "/a/1/th_tds_khong_giam_dung_so_quy_dinh.pcm": "9421b7eb7a5ca7c7883c773f9641ca073e57dd8b07f4f60267a936a32abeef4f",
   "/a/1/th_tds_khong_tang_dung_so_quy_dinh.pcm": "ce16c19981f3f7b35b755e244337fb9f96055795f4bf8e7f5b25b11c6f53c201",
-  "/a/1/th_tds_tang_so_sai.pcm": "714742daabdc94bf8c61b2c801a20b1fbafd2f28a68df36643bf664a26d775dc",
   "/a/1/th_tds_tang_so_tang_toc_do.pcm": "eac925096aeb5a19b666a03e9701b6e2cd836fcd7cff64a9afd60fce5514e00a",
   "/a/1/th_thi_dat.pcm": "4418c49c50bde7149b69b26a49d2e5fe8d7b117fa8d80b060a6cfd5ef0312214",
   "/a/1/th_thi_truot.pcm": "cc868e3bcb0faa742033c8bbe0ba63a1df64d5522b91cbaf985fb018ba653673",
@@ -166,6 +162,7 @@
   "/a/hd/khong_tinh_loi.pcm": "ceeaf1abc64c03ae9bbf26ad80be2d01d4d01ab1c9d81d61ad29ad947458f827",
   "/a/hd/ve_cham_loi.pcm": "5f519eba75f364006d1819ef3f29f103c3dca31c00f9f53a232225c20a11bec9",
   "/a/x/di_sai_duong.pcm": "2e61598f43efbe6ac1175b5027eb8b6bd986a744a6aa8dbc0917314e6bf8dad7",
-  "/profiles.json": "a20dd341443e61f8b287f770149ddebcaa2fff8f229fc3acfd24fa8c588df70d"
+  "/profiles.json": "4861920b3110e275009fa034ab662b0a2432bc9145613b010610a1a814b312bf",
+  "/ban-du-lieu.txt": "7de1555df0c2700329e815b93b32c571c3ea54dc967b89e81ab73b9972b72d1d"
  }
 }
