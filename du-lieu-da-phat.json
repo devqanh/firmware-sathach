@@ -1,5 +1,5 @@
 {
- "banDuLieu": 4,
+ "banDuLieu": 5,
  "tep": {
   "/a/1/am_thanh_khancap.pcm": "d414fb03eda2026ba2a79c169d01284280c08dd292082abdc4e6484aca9451e0",
   "/a/1/ban_bi_truat_quyen_thi.pcm": "aa746f7c7be963405ac96a48d96877a0aa8726e0307219849e715fa88d5751d2",
@@ -122,7 +122,6 @@
   "/a/dtv2/E_VUOTDENDO.pcm": "d76b0fa7481f39f7adfbfeb7d8dbc00d1f6639ee8419e66d203c5a7357470389",
   "/a/dtv2/E_VUOT_CHUATINHIEU.pcm": "0dfb26f43b1971b3e7cf46567197e17995a7a7cc528f0a5e7a90b50a7cde1d72",
   "/a/dtv2/E_XN_KHONG_BAT.pcm": "d4a0d0133eec845d5cd661302d018115222b267092fc6aab9551650f877cced1",
-  "/a/dtv2/E_XN_KHONG_TAT.pcm": "020f713c3b0c15a46acd398ed3c7c0940f15caa7f06f345554eb51f7adf9b669",
   "/a/dtv2/LC01.pcm": "72277e37c89ba08b37ffb5766379132f9464e37dc17be59c4c878e765b527bf3",
   "/a/dtv2/LC02.pcm": "bb744fedb61573245ad9f38eb2dfda738383f480ce7a2a796b1143ee5091f519",
   "/a/dtv2/LC03.pcm": "5acc4d9358928775be340675bb911eb42abda2c23a44b2c0d15e1aa497d47e0f",
@@ -162,7 +161,7 @@
   "/a/hd/khong_tinh_loi.pcm": "ceeaf1abc64c03ae9bbf26ad80be2d01d4d01ab1c9d81d61ad29ad947458f827",
   "/a/hd/ve_cham_loi.pcm": "5f519eba75f364006d1819ef3f29f103c3dca31c00f9f53a232225c20a11bec9",
   "/a/x/di_sai_duong.pcm": "2e61598f43efbe6ac1175b5027eb8b6bd986a744a6aa8dbc0917314e6bf8dad7",
-  "/profiles.json": "4861920b3110e275009fa034ab662b0a2432bc9145613b010610a1a814b312bf",
-  "/ban-du-lieu.txt": "7de1555df0c2700329e815b93b32c571c3ea54dc967b89e81ab73b9972b72d1d"
+  "/profiles.json": "ff8510cf42be5bb3937a3325043ef9dd99ff7e5fac0ff2ba394ac2c11a7e4b38",
+  "/ban-du-lieu.txt": "f0b5c2c2211c8d67ed15e75e656c7862d086e9245420892a7de62cd9ec582a06"
  }
 }

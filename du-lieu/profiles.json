@@ -1257,15 +1257,6 @@
    ],
    "common": [
     {
-     "btn": "sai_bai",
-     "label": "Đi sai quy trình",
-     "clip": "ban_da_di_sai_quy_trinh_thi",
-     "dq": true,
-     "sym": "sq",
-     "key": "sq",
-     "s": "Đi sai quy trình"
-    },
-    {
      "btn": "dinh_chi",
      "label": "Gây tai nạn / đình chỉ",
      "clip": "dtv2/LC05",
@@ -1330,15 +1321,6 @@
        "pts": 10,
        "key": "so",
        "s": "Không bật xi nhan"
-      },
-      {
-       "btn": "E_XN_KHONG_TAT",
-       "label": "Không tắt xi nhan",
-       "clip": "dtv2/E_XN_KHONG_TAT",
-       "soft": "Không tắt xi nhan",
-       "pts": 10,
-       "key": "so",
-       "s": "Không tắt xi nhan"
       },
       {
        "btn": "E_PHANHDO_KHOIHANH",
@@ -1442,15 +1424,6 @@
        "pts": 10,
        "key": "so",
        "s": "Không bật xi nhan"
-      },
-      {
-       "btn": "E_XN_KHONG_TAT",
-       "label": "Không tắt xi nhan",
-       "clip": "dtv2/E_XN_KHONG_TAT",
-       "soft": "Không tắt xi nhan",
-       "pts": 10,
-       "key": "so",
-       "s": "Không tắt xi nhan"
       },
       {
        "btn": "E_CHOANGLAI_VUOT",
@@ -1679,15 +1652,6 @@
        "s": "Không bật xi nhan"
       },
       {
-       "btn": "E_XN_KHONG_TAT",
-       "label": "Không tắt xi nhan",
-       "clip": "dtv2/E_XN_KHONG_TAT",
-       "soft": "Không tắt xi nhan",
-       "pts": 10,
-       "key": "so",
-       "s": "Không tắt xi nhan"
-      },
-      {
        "btn": "E_CHUYENHUONG_DOTNGOT",
        "label": "Chuyển hướng đột ngột",
        "clip": "dtv2/E_CHUYENHUONG_DOTNGOT",
@@ -1829,15 +1793,6 @@
        "pts": 10,
        "key": "so",
        "s": "Không bật xi nhan"
-      },
-      {
-       "btn": "E_XN_KHONG_TAT",
-       "label": "Không tắt xi nhan",
-       "clip": "dtv2/E_XN_KHONG_TAT",
-       "soft": "Không tắt xi nhan",
-       "pts": 10,
-       "key": "so",
-       "s": "Không tắt xi nhan"
       },
       {
        "btn": "E_CHUYENHUONG_DOTNGOT",
@@ -1982,15 +1937,6 @@
        "pts": 10,
        "key": "so",
        "s": "Không bật xi nhan"
-      },
-      {
-       "btn": "E_XN_KHONG_TAT",
-       "label": "Không tắt xi nhan",
-       "clip": "dtv2/E_XN_KHONG_TAT",
-       "soft": "Không tắt xi nhan",
-       "pts": 10,
-       "key": "so",
-       "s": "Không tắt xi nhan"
       },
       {
        "btn": "E_QUANSAT_QUAYDAU",
@@ -2270,15 +2216,6 @@
        "s": "Không bật xi nhan"
       },
       {
-       "btn": "E_XN_KHONG_TAT",
-       "label": "Không tắt xi nhan",
-       "clip": "dtv2/E_XN_KHONG_TAT",
-       "soft": "Không tắt xi nhan",
-       "pts": 5,
-       "key": "so",
-       "s": "Không tắt xi nhan"
-      },
-      {
        "btn": "E_DUNG_KHONGGIAMSO",
        "label": "Không giảm hết số",
        "clip": "dtv2/E_DUNG_KHONGGIAMSO",
@@ -2384,15 +2321,6 @@
        "s": "Không bật xi nhan"
       },
       {
-       "btn": "E_XN_KHONG_TAT",
-       "label": "Không tắt xi nhan",
-       "clip": "dtv2/E_XN_KHONG_TAT",
-       "soft": "Không tắt xi nhan",
-       "pts": 10,
-       "key": "so",
-       "s": "Không tắt xi nhan"
-      },
-      {
        "btn": "E_GIAMTOC",
        "label": "Không giảm tốc độ",
        "clip": "dtv2/E_GIAMTOC",
@@ -2479,15 +2407,6 @@
        "pts": 10,
        "key": "so",
        "s": "Không bật xi nhan"
-      },
-      {
-       "btn": "E_XN_KHONG_TAT",
-       "label": "Không tắt xi nhan",
-       "clip": "dtv2/E_XN_KHONG_TAT",
-       "soft": "Không tắt xi nhan",
-       "pts": 10,
-       "key": "so",
-       "s": "Không tắt xi nhan"
       },
       {
        "btn": "E_VUOTDENDO",
@@ -2586,15 +2505,6 @@
        "pts": 10,
        "key": "so",
        "s": "Không bật xi nhan"
-      },
-      {
-       "btn": "E_XN_KHONG_TAT",
-       "label": "Không tắt xi nhan",
-       "clip": "dtv2/E_XN_KHONG_TAT",
-       "soft": "Không tắt xi nhan",
-       "pts": 10,
-       "key": "so",
-       "s": "Không tắt xi nhan"
       },
       {
        "btn": "LC02",
